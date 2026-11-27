@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NOME}} – Bozza di sito</title>
+<meta name="description" content="Bozza non ufficiale di sito web per {{NOME}}.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --board:#1b2623;
+  --board-2:#25342f;
+  --chalk:#f4f1e8;
+  --chalk-dim:#c5cfc9;
+  --amber:#e8a93a;
+  --hop:#9cc27a;
+  --line:#3a4d46;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:var(--board);
+  color:var(--chalk);
+  line-height:1.6;
+  font-size:17px;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--amber);color:var(--board);padding:10px 16px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+
+header{padding:16px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;font-weight:700;color:var(--amber)}
+nav a{margin-left:20px;text-decoration:none;font-size:.95rem;color:var(--chalk-dim)}
+nav a:hover{color:var(--amber)}
+
+/* Hero */
+.hero{padding:50px 0 66px}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.08}
+h1 span{color:var(--amber)}
+.lead{margin-top:18px;color:var(--chalk-dim);max-width:36ch;font-size:1.1rem}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--amber)}
+.btn.primary{background:var(--amber);color:var(--board)}
+.btn.primary:hover{background:#f2bd5e}
+.btn.ghost:hover{background:rgba(232,169,58,.15)}
+
+.glass{position:relative;width:170px;height:250px;margin:0 auto}
+.glass .cup{
+  position:absolute;inset:34px 0 0 0;
+  clip-path:polygon(6% 0,94% 0,80% 100%,20% 100%);
+  background:linear-gradient(180deg,#f0b843 0%,#d58f1c 100%);
+}
+.glass .foam{
+  position:absolute;left:3%;right:3%;top:0;height:64px;border-radius:40px 40px 18px 18px;
+  background:var(--chalk);
+  box-shadow:inset 0 -6px 0 #e3dccb;
+}
+.glass .shine{position:absolute;left:22%;top:80px;width:12px;height:110px;border-radius:8px;background:rgba(255,255,255,.28)}
+
+section{padding:56px 0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px;color:var(--chalk)}
+.sub{color:var(--chalk-dim);margin-bottom:28px;max-width:55ch}
+
+/* Menu a lavagna */
+.board{background:var(--board-2);border:3px solid var(--line);padding:26px 24px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.cols h3{color:var(--amber);font-family:Georgia,serif;font-size:1.25rem;margin-bottom:8px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.row{display:flex;align-items:baseline;gap:8px;padding:6px 0}
+.row .dots{flex:1;border-bottom:2px dotted #4d6259;transform:translateY(-4px)}
+.row .price{color:var(--hop);font-weight:700;white-space:nowrap}
+.note{margin-top:16px;color:var(--chalk-dim);font-size:.93rem}
+
+/* Eventi */
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.event{background:var(--board-2);border-left:6px solid var(--amber);padding:18px 20px}
+.event small{display:block;color:var(--hop);font-weight:700;margin-bottom:2px}
+.event p{color:var(--chalk-dim);font-size:.95rem}
+
+/* Orari */
+.table{max-width:460px}
+.table div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.table div:last-child{border-bottom:0}
+.table span:last-child{color:var(--chalk-dim)}
+
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.contact p{margin-bottom:6px}
+.link{color:var(--amber);font-weight:700}
+
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--chalk-dim);font-size:.92rem}
+footer p{margin-bottom:6px}
+footer strong{color:var(--chalk)}
+
+@media (max-width:720px){
+  .hero .wrap{grid-template-columns:1fr}
+  .glass{order:-1;transform:scale(.8);transform-origin:center top;margin-bottom:-40px}
+  nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bozza{background:#fff3c4;color:#3a2c00;text-align:center;padding:8px 12px;font-size:.9rem;font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#principale">Vai al contenuto</a>
+<div class="bozza">Bozza non ufficiale preparata per {{NOME}}: testi, menu, orari e prezzi sono esempi da verificare con il locale.</div>
+
+<header>
+  <div class="wrap">
+    <div class="logo">{{NOME}}</div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#serate">Serate</a>
+      <a href="#orari">Orari</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principale">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Birra fresca, buon cibo e <span>serate in compagnia</span></h1>
+      <p class="lead">Vieni a cena con gli amici o passa per una birra. Per prenotare il tavolo basta una chiamata.</p>
+      <div class="btns">
+        <a class="btn primary" href="{{TEL_HREF}}">Prenota un tavolo</a>
+        <a class="btn ghost" href="#menu">Guarda il menu</a>
+      </div>
+    </div>
+    <div class="glass" aria-hidden="true"><div class="cup"></div><div class="foam"></div><div class="shine"></div></div>
+  </div>
+</div>
+
+<section id="menu" style="background:var(--board-2)">
+  <div class="wrap">
+    <h2>Il menu</h2>
+    <p class="sub">Sempre aggiornato, con i prezzi ben visibili: i clienti sanno già cosa aspettarsi prima di arrivare.</p>
+    <div class="board">
+      <div class="cols">
+        <div>
+          <h3>Birre</h3>
+          <div class="row"><span>Birra alla spina piccola</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Birra alla spina media</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Birra artigianale</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Birra in bottiglia</span><span class="dots"></span><span class="price">XX €</span></div>
+        </div>
+        <div>
+          <h3>Cucina</h3>
+          <div class="row"><span>Hamburger</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Panini</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Pizze</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Tagliere misto</span><span class="dots"></span><span class="price">XX €</span></div>
+        </div>
+        <div>
+          <h3>Per finire</h3>
+          <div class="row"><span>Dolce del giorno</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Caffè</span><span class="dots"></span><span class="price">XX €</span></div>
+          <div class="row"><span>Amari e distillati</span><span class="dots"></span><span class="price">XX €</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="note">Nomi e prezzi sono un esempio: li sostituiamo con quelli del tuo locale. Per gli allergeni, il sito può indicare dove trovare le informazioni in sala.</p>
+  </div>
+</section>
+
+<section id="serate">
+  <div class="wrap">
+    <h2>Serate ed eventi</h2>
+    <p class="sub">Musica, partite e serate a tema: qui puoi pubblicare il calendario e cambiarlo quando vuoi.</p>
+    <div class="events">
+      <div class="event"><small>Esempio</small><strong>Serata musica dal vivo</strong><p>Esempio di evento: scrivi qui cosa succede e a che ora.</p></div>
+      <div class="event"><small>Esempio</small><strong>Cena e birra in compagnia</strong><p>Esempio di evento: menu speciale o offerta del giorno.</p></div>
+      <div class="event"><small>Esempio</small><strong>Partita sul maxischermo</strong><p>Esempio di evento: avvisa i clienti con qualche giorno di anticipo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="orari" style="background:var(--board-2)">
+  <div class="wrap">
+    <h2>Orari di apertura</h2>
+    <p class="sub">Orari e giorni di chiusura sempre corretti, anche per ferie e festivi.</p>
+    <div class="table">
+      <div><span>Lunedì</span><span>da confermare</span></div>
+      <div><span>Martedì</span><span>da confermare</span></div>
+      <div><span>Mercoledì</span><span>da confermare</span></div>
+      <div><span>Giovedì</span><span>da confermare</span></div>
+      <div><span>Venerdì</span><span>da confermare</span></div>
+      <div><span>Sabato</span><span>da confermare</span></div>
+      <div><span>Domenica</span><span>da confermare</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap">
+    <h2>Dove siamo</h2>
+    <div class="contact" style="margin-top:22px">
+      <div>
+        <p><strong>Indirizzo</strong></p>
+        <p>{{INDIRIZZO}}</p>
+        <p style="margin-top:14px"><a class="link" href="{{MAPS_URL}}">Apri su Google Maps</a></p>
+      </div>
+      <div>
+        <p><strong>Telefono</strong></p>
+        <p><a class="link" href="{{TEL_HREF}}">{{TEL_VIS}}</a></p>
+        <p style="margin-top:14px"><strong>Social</strong></p>
+        <p>{{SOCIAL}}</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Dati aziendali</strong><br>
+    [Ragione sociale] · P.IVA [00000000000]<br>
+    Sede: {{INDIRIZZO_UNA_RIGA}}</p>
+    <p>Questo sito non raccoglie dati personali e non utilizza cookie: per prenotare basta una telefonata.</p>
+    <p>Bevi responsabilmente. La vendita di alcolici ai minori di 18 anni è vietata.</p>
+    <p>Bozza non ufficiale preparata per {{NOME}}: nome, menu, orari, prezzi e foto sono esempi o segnaposto e vanno verificati con il locale prima della pubblicazione.</p>
+  </div>
+</footer>
+
+</body>
+</html>
