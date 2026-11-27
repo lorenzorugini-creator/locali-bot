@@ -1,5 +1,18 @@
 {
-  "fatti": {},
+  "fatti": {
+    "pizzeria-mio-nonno-diceva-1a4c": {
+      "nome": "Pizzeria Mio nonno diceva...",
+      "data": "2026-11-27"
+    },
+    "pizzeria-braccio-di-ferro-3b0e": {
+      "nome": "Pizzeria Braccio di ferro",
+      "data": "2026-11-27"
+    },
+    "pizzeria-sette-rioni-1c5a": {
+      "nome": "Pizzeria Sette Rioni",
+      "data": "2026-11-27"
+    }
+  },
   "saltati": [
     "fedy-pizza",
     "notorious-pub",
