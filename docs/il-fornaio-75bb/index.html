@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il Fornaio – Bozza di sito</title>
+<meta name="description" content="Bozza non ufficiale di sito web per Il Fornaio.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --ink:#1f2d2b;
+  --sage:#7f9d90;
+  --sage-dark:#4f6f63;
+  --blush:#ecd3c8;
+  --bone:#f7f3ee;
+  --white:#ffffff;
+  --muted:#5f6d69;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:var(--bone);
+  color:var(--ink);
+  line-height:1.65;
+  font-size:17px;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sage-dark);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+
+header{padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;font-weight:700;letter-spacing:.3px}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--sage-dark)}
+
+/* Hero */
+.hero{padding:50px 0 70px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+h1{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(2.3rem,6vw,3.8rem);
+  line-height:1.08;
+  font-weight:700;
+}
+h1 em{font-style:italic;color:var(--sage-dark)}
+.lead{margin-top:20px;color:var(--muted);max-width:36ch;font-size:1.1rem}
+.btns{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--ink)}
+.btn.primary{background:var(--ink);color:var(--bone)}
+.btn.primary:hover{background:var(--sage-dark);border-color:var(--sage-dark)}
+.btn.ghost:hover{background:var(--blush);border-color:var(--blush)}
+
+.art{position:relative;height:340px}
+.art span{position:absolute;display:block;border-radius:50%}
+.art .a{width:250px;height:250px;background:var(--blush);right:10px;top:0}
+.art .b{width:170px;height:170px;background:var(--sage);right:150px;top:150px}
+.art .c{width:90px;height:90px;border:3px solid var(--ink);right:0;top:230px}
+
+section{padding:60px 0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:30px;max-width:55ch}
+
+/* Listino */
+.menu{background:var(--white);padding:34px 30px;max-width:640px;box-shadow:0 2px 0 var(--blush)}
+.row{display:flex;align-items:baseline;gap:10px;padding:9px 0}
+.row .name{font-weight:600}
+.row .dots{flex:1;border-bottom:2px dotted #c9d3cf;transform:translateY(-4px)}
+.row .price{color:var(--sage-dark);font-weight:700;white-space:nowrap}
+.note{margin-top:16px;color:var(--muted);font-size:.93rem}
+
+/* Galleria segnaposto */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.tile{
+  aspect-ratio:4/5;display:flex;align-items:flex-end;padding:14px;
+  color:var(--ink);font-size:.9rem;font-weight:600;
+  background:linear-gradient(160deg,var(--blush),#f6e7e0);
+}
+.tile:nth-child(2){background:linear-gradient(160deg,#c3d4cb,#e1ebe6)}
+.tile:nth-child(3){background:linear-gradient(160deg,#ead8cf,#d9c3b8)}
+.tile:nth-child(4){background:linear-gradient(160deg,#dbe6e0,#b9cfc4)}
+
+/* Orari */
+.hours{background:var(--ink);color:var(--bone)}
+.hours h2{color:var(--bone)}
+.hours .sub{color:#b8c5c1}
+.table{max-width:480px}
+.table div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #3a4a47}
+.table div:last-child{border-bottom:0}
+.table span:last-child{color:#b8c5c1}
+
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.contact p{margin-bottom:6px}
+.link{color:var(--sage-dark);font-weight:700}
+
+footer{padding:26px 0;color:var(--muted);font-size:.9rem;border-top:1px solid #ddd5cb}
+footer p{margin-bottom:6px}
+.legal{margin-bottom:14px;color:var(--ink)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bone);padding:10px 16px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+
+@media (max-width:720px){
+  .hero .wrap{grid-template-columns:1fr}
+  .art{height:220px;order:-1}
+  .art .a{width:170px;height:170px;right:auto;left:20px}
+  .art .b{width:120px;height:120px;right:auto;left:130px;top:100px}
+  .art .c{width:60px;height:60px;right:20px;top:20px}
+  nav{display:none}
+  .menu{padding:24px 18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bozza{background:#fff3c4;color:#3a2c00;text-align:center;padding:8px 12px;font-size:.9rem;font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#principale">Vai al contenuto</a>
+<div class="bozza">Bozza non ufficiale preparata per Il Fornaio: testi, menu, orari e prezzi sono esempi da verificare con il locale.</div>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Il Fornaio</div>
+    <nav>
+      <a href="#servizi">Prodotti</a>
+      <a href="#lavori">Foto</a>
+      <a href="#orari">Orari</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principale">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Il tuo negozio <em>di fiducia</em></h1>
+      <p class="lead">Qualità, cortesia e consigli giusti. Passa a trovarci o chiamaci.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:+3907543735">Chiamaci</a>
+        <a class="btn ghost" href="#servizi">Cosa trovi da noi</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true"><span class="a"></span><span class="b"></span><span class="c"></span></div>
+  </div>
+</div>
+
+<section id="servizi">
+  <div class="wrap">
+    <h2>Cosa trovi da noi</h2>
+    <p class="sub">Un listino chiaro, sempre aggiornato: i clienti vedono subito cosa offri e quanto costa.</p>
+    <div class="menu">
+      <div class="row"><span class="name">Prodotti principali</span><span class="dots"></span><span class="price">da XX €</span></div>
+      <div class="row"><span class="name">Novità</span><span class="dots"></span><span class="price">da XX €</span></div>
+      <div class="row"><span class="name">Offerte del mese</span><span class="dots"></span><span class="price">da XX €</span></div>
+      <div class="row"><span class="name">Su ordinazione</span><span class="dots"></span><span class="price">da XX €</span></div>
+      <div class="row"><span class="name">Servizi su richiesta</span><span class="dots"></span><span class="price">da XX €</span></div>
+    </div>
+    <p class="note">Nomi e prezzi di questa pagina sono un esempio: li sostituiamo con quelli del tuo salone.</p>
+  </div>
+</section>
+
+<section id="lavori" style="background:var(--white)">
+  <div class="wrap">
+    <h2>Il nostro negozio</h2>
+    <p class="sub">Qui compaiono le foto dei tuoi tagli e colori, per far vedere il tuo stile prima ancora di entrare.</p>
+    <div class="gallery">
+      <div class="tile">Foto dei prodotti</div>
+      <div class="tile">Foto dei prodotti</div>
+      <div class="tile">Foto dei prodotti</div>
+      <div class="tile">Foto dei prodotti</div>
+    </div>
+  </div>
+</section>
+
+<section id="orari" class="hours">
+  <div class="wrap">
+    <h2>Orari di apertura</h2>
+    <p class="sub">Orari e giorni di chiusura sempre corretti, anche per ferie e festivi.</p>
+    <div class="table">
+      <div><span>Lunedì</span><span>da confermare</span></div>
+      <div><span>Martedì</span><span>da confermare</span></div>
+      <div><span>Mercoledì</span><span>da confermare</span></div>
+      <div><span>Giovedì</span><span>da confermare</span></div>
+      <div><span>Venerdì</span><span>da confermare</span></div>
+      <div><span>Sabato</span><span>da confermare</span></div>
+      <div><span>Domenica</span><span>da confermare</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti">
+  <div class="wrap">
+    <h2>Dove siamo</h2>
+    <div class="contact" style="margin-top:22px">
+      <div>
+        <p><strong>Indirizzo</strong></p>
+        <p>indirizzo da confermare<br>Perugia (PG)</p>
+        <p style="margin-top:14px"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Il%20Fornaio%20%20Perugia">Apri su Google Maps</a></p>
+      </div>
+      <div>
+        <p><strong>Telefono</strong></p>
+        <p><a class="link" href="tel:+3907543735">+39 075 43735</a></p>
+        <p style="margin-top:14px"><strong>Social</strong></p>
+        <p><span>da confermare</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="legal"><strong>Dati aziendali</strong><br>
+    [Ragione sociale o nome del titolare] · P.IVA [00000000000]<br>
+    Sede: indirizzo da confermare</p>
+    <p>Questo sito non raccoglie dati personali e non utilizza cookie: per prenotare basta una telefonata.</p>
+    <p>Bozza non ufficiale preparata per Il Fornaio: nome, menu, orari, prezzi e foto sono esempi o segnaposto e vanno verificati con il locale prima della pubblicazione.</p>
+  </div>
+</footer>
+
+</body>
+</html>
