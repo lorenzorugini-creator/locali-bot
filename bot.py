@@ -15,6 +15,8 @@ import re
 import unicodedata
 from datetime import date
 from pathlib import Path
+import urllib.parse
+import urllib.request
 from urllib.parse import quote
 
 RADICE = Path(__file__).resolve().parent
@@ -36,6 +38,21 @@ MESSAGGI = {
     "pizzeria": "dove mostrare menu, orari e come ordinare",
     "pub": "dove mostrare menu, serate ed eventi",
     "parrucchiere": "dove mostrare servizi, orari e prezzi",
+    "ristorante": "dove mostrare menu, orari e come prenotare",
+    "bar": "dove mostrare menu, orari e novità",
+    "negozio": "dove mostrare prodotti, orari e contatti",
+}
+
+# Catene e grandi marchi: non sono clienti adatti.
+CATENE = (
+    "eurospin", "conad", "pam ", "todis", "unieuro", "tagliatella",
+    "coop", "lidl", "despar", "brums",
+)
+# Tipi di negozio per cui abbiamo il modello "negozio".
+NEGOZI = {
+    "clothes", "bakery", "butcher", "florist", "books", "gift", "greengrocer",
+    "hardware", "doityourself", "shoes", "jewelry", "optician", "stationery",
+    "pet", "furniture", "car_repair", "radiotechnics",
 }
 
 
@@ -68,12 +85,22 @@ def leggi_locali():
 
 def categoria(r):
     nome = r.get("name", "").lower()
-    if r.get("shop") == "hairdresser":
+    if any(c in nome for c in CATENE):
+        return None
+    negozio = r.get("shop", "")
+    locale = r.get("amenity", "")
+    if negozio == "hairdresser":
         return "parrucchiere"
-    if r.get("amenity") == "pub":
+    if locale == "pub":
         return "pub"
     if re.search(r"\bpiz", nome):
         return "pizzeria"
+    if locale == "restaurant":
+        return "ristorante"
+    if locale in ("bar", "cafe"):
+        return "bar"
+    if negozio in NEGOZI:
+        return "negozio"
     return None
 
 
@@ -228,6 +255,36 @@ def sezione(r, cat, k):
     ) % (r["name"], cat, numero, url_base() + k + "/", r["name"], messaggio(r, cat, k))
 
 
+def testo_telegram(r, cat, k):
+    return (
+        "Bozza pronta: %s (%s)\nTelefono: %s\nAnteprima: %s\n\n"
+        "Prima di inviare: cerca \"%s Perugia\" su Google. "
+        "Se ha già un sito suo, NON inviare.\n\nMessaggio da copiare:\n\n%s"
+    ) % (
+        r["name"], cat, telefono(r) or "non indicato",
+        url_base() + k + "/", r["name"], messaggio(r, cat, k),
+    )
+
+
+def invia_telegram(testi):
+    """Manda i messaggi a te su Telegram. Token e chat arrivano dai Secrets di GitHub."""
+    token = os.environ.get("TELEGRAM_TOKEN", "")
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+    if not token or not chat:
+        print("Telegram non configurato: salto l'invio.")
+        return
+    for testo in testi:
+        dati = urllib.parse.urlencode({"chat_id": chat, "text": testo[:4000]}).encode()
+        try:
+            urllib.request.urlopen(
+                "https://api.telegram.org/bot%s/sendMessage" % token, data=dati, timeout=20
+            )
+        except Exception as errore:
+            print("Invio Telegram non riuscito:", type(errore).__name__, getattr(errore, "code", ""))
+            return
+    print("Inviati %d messaggi su Telegram." % len(testi))
+
+
 def aggiorna_da_inviare(blocchi):
     percorso = RADICE / "DA_INVIARE.md"
     vecchio = ""
@@ -249,13 +306,16 @@ def main():
         return
     prepara_docs()
     blocchi = []
+    testi = []
     for r, cat, k in scelti:
         crea_sito(r, cat, k)
         blocchi.append(sezione(r, cat, k))
+        testi.append(testo_telegram(r, cat, k))
         stato["fatti"][k] = {"nome": r["name"], "data": date.today().isoformat()}
         print("Preparata la bozza per: %s (%s)" % (r["name"], cat))
     aggiorna_da_inviare(blocchi)
     salva_stato(stato)
+    invia_telegram(testi)
 
 
 if __name__ == "__main__":
