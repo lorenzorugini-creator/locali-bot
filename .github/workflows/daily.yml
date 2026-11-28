@@ -19,6 +19,9 @@ jobs:
           python-version: "3.12"
 
       - name: Prepara siti e messaggi
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot.py
 
       - name: Salva i file nel repository
