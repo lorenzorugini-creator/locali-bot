@@ -3,26 +3,37 @@ Bar da Pippo;bar;;;;;;;;
 Il Greco;restaurant;;;;;;;;
 Tokyo;restaurant;;;;;;;;
 EniBar;bar;;;;;;;;
+La Feltrinelli;;books;;;;;;Corso Pietro Vannucci;78/82
 Bar Fortebraccio;bar;;;;;;;;
 Loop Café;bar;;;;;;;;
 Orto del Frate;restaurant;;;;;;;;
+Il Fornaio;;bakery;;+39 075 43735;;;;;
 Bar A.L.A.;bar;;;;;;;;
 Pizzeria Mio nonno diceva...;restaurant;;;+39 331 891 7910;;;;Strada di Ponte d'Oddi;47
+Ponte San Giovanni;;clothes;;;;;;;
+Valeri Service;;hardware;;;;;;Via Curtatone e Montanara;25
 Pizza Express;restaurant;;;;;;;Via Sicilia;1
 Royal;bar;;;;;;;Via Brunamonti;45
 Bar Loris;bar;;;;;;;;
 Costarelli;bar;;;;;;;;
 Punto di Vista;pub;;;;;;;;
 Valentina;restaurant;;;;;;;;
+Buonumori;;clothes;;;;;;Corso Pietro Vannucci;55
+United Colors of Benetton;;clothes;;;;;;;50
 Le Orme Cicchetteria;restaurant;;;+39 075 46405;;https://www.facebook.com/leormecicchetteria/;;Strada di Ponte d'Oddi;84
 Bar dello studente;cafe;;;;;;;Via Francesco Innamorati;1
 Trattoria delle Volte;restaurant;;;;;;;;
+CO.FO.PA;;bakery;;;;;;Piazza Matteotti;12
+Les Fleurs;;florist;;;;;;;
 Uno+Uno;bar;;;;;;;;
 MR. Chips;fast_food;;;+39 075 5555 5578;;;;Piazza Matteotti;41
+Zoogarden;;pet;;;;;;;
 "Pizzeria ""Il Circoletto del Laghetto""";restaurant;;;;;;;;
 Tux Caffé;cafe;;;+39 075 505 1358;;;;Via Enrico Toti;21
 Manzoni Pizzeria Taperia;restaurant;;;;;;;;
+Pasticceria Monteluce;;bakery;;;;;;;
 Mater Gratiae;restaurant;;;;;;;;
+La Scolastica;;books;;;;;;;
 Pizzeria Capri;restaurant;;;;;;;;
 Caffé della Penna;cafe;;;;;;;;
 Bar 3 archetti;cafe;;;;;;;Corso Cavour;56/60
@@ -44,6 +55,7 @@ Crudo;restaurant;;;;;;;Via Cipriano Piccolpasso;145
 Sun;restaurant;;;;;;;;
 Pizzeria La Romantica;restaurant;;;;;;;Borgo XX Giugno;9
 Tavola Calda;fast_food;;;;;;;;
+L'altra libreria;;books;;;;;;;
 Effegi Acconciature di Betti e Bianconi;;hairdresser;;+39 075 5733862;;;;Piazza Ignazio Danti;10
 Joyce;pub;;;;;;;;
 Kebab;fast_food;;;;;;;;
@@ -51,6 +63,7 @@ Notorious Pub;pub;;;+39 075 690341;;https://www.facebook.com/notoriouspubperugia
 Poggio Del Sole;restaurant;;;;;;;;
 Hello Pizza;restaurant;;;;;;;;
 Bar Fortuna;cafe;;;;;;;;
+Brums;;clothes;;;;;;;
 Menchetti;fast_food;;;;;;;;
 Bio Bar;bar;;;;;;;;
 La Campagnola;restaurant;;;;;;;Corso Cavour;202
@@ -60,10 +73,15 @@ Grande Shangai 2;restaurant;;;;;;;;
 Tabacchi Jazz rist. pizz.;restaurant;;;;;;;;
 Uomo - Donna;;hairdresser;;;;;;;
 Bar;cafe;;;;;;;;
+Il Baroncino;;butcher;;;;;;;
+Grimana Libri;;books;;;;;;;
+Il Baroncino - Salumificio Perugino;;butcher;;;;;;;
 Bar Pannacci - Edicola;cafe;;;;;;;;
 Bar Devil;cafe;;;;;;;Strada Tiberina Nord;142 a/b
 La Lira Osteria;restaurant;;;;;;;;
+Az. Agricola Sett'Olmi;;greengrocer;;;;;;;
 Non C'Era;restaurant;;;;;;;;
+Il Nido dei Golosi - past. panet. café;;bakery;;;;;;;
 Osteria del Donca;restaurant;;;;;;;;
 China's Bar;cafe;;;;;;;;
 Stellar Café;cafe;;;;;;;;
@@ -72,46 +90,76 @@ Pizzeria Piscine;restaurant;;;;;;;;
 Bistrot Sfizi Coffee;bar;;;;;;;;
 Trilogy pub;pub;;;;;;;;
 Bar Due+Due;cafe;;;;;;;via XX Settembre;110
+Centro Auto;;car_repair;;;;;;;
 Fedy Pizza;restaurant;;;+393382826618;;;;;
 Bar Tenda;cafe;;;;;;;;
+Lucaroni - panet. pastic.;;bakery;;;;;;;
 Osteria del Bosco;restaurant;;;;;;;;
+Elettrauto;;car_repair;;;;;;;
+Centro Carni;;butcher;;;;;;;
+Panetteria Pasticceria;;bakery;;;;;;;
+Casa Idea;;gift;;;;;;;
 Arrosti - Salumi;fast_food;;;;;;;;
 Bar Centrale;cafe;;;;;;;;
+Edicola;;books;;;;;;;
 La Tagliatella;fast_food;;;;;;;;
 Pizza;fast_food;;;;;;;;
 Cral Pro Loco Colombella;cafe;;;;;;;;
 Blue Bar;cafe;;;;;;;;
 Bar;cafe;;;;;;;;
 Ecce Bombo;pub;;;;;;;Via Francesco Innamorati;6b
+La Dolce Notte;;bakery;;;;;;;
 Città della Domenica pizzeria ristorante;restaurant;;;;;;;;
 Bar del Ciccio;cafe;;;;;;;;
+Urania;;bakery;;;;;;;
+Dominici;;butcher;;;;;;;
+Il Cerchio Cartoleria - Libreria;;books;;;;;;;
+L'Orto di Casa;;greengrocer;;;;;;;
+Brocani;;florist;;;;;;;
+Mamy & Mousy;;clothes;;;;;;Via Firenze;34
 Non Solo Moda;;hairdresser;;;;;;;
 Bar Firenze;cafe;;;;;;;;
 Bar Giusy;cafe;;;;;;;;
 El Cordobes pizz. rist.;restaurant;;;;;;;;
+3F - Ferramenta - Elettricità;;hardware;;;;;;;
 Poster;;hairdresser;;;;;;;
+L'Angolo Fiorito;;florist;;;;;;;
 Enoteca Oberdan Perugia;pub;;;;;;;Via Oberdan;23
+Panetteria - Pasticceria;;bakery;;;;;;;
 La Leccornia Bar Gelateria;cafe;;;;;;;;
 pizz. rist. La Freccia di Cupido;restaurant;;;;;;;;
 Bar Mosa';cafe;;;;;;;;
 Rosticceria;fast_food;;;;;;;;
+Sonia pastic. panet.;;bakery;;;;;;;
+Autofficina;;car_repair;;;;;;;
 Bar Giardino;cafe;;;;;;;;
 La Pannocchia piz. rist.;restaurant;;;;;;;;
+Meniconi Carni;;butcher;;;;;;;
 Emanuele e Franco;;hairdresser;;;;;;;
+Bar Nuovaluce;;bakery;;;;;;;
 Bar Nuovaluce;cafe;;;;;;;;
+L'Alfabeto - edicola;;books;;;;;;;
+Fiori d'Oriente;;florist;;;;;;;
 Pizza;fast_food;;;;;;;;
 Circolo Endas;cafe;;;;;;;;
+Per ragazzi;;clothes;;;;;;;
 Central Bar Borsalino;bar;;;;;;;;
 Borsalino 2 tavola calda rostic.;fast_food;;;;;;;;
 Bar dello Sport;cafe;;;;;;;;
 Agriturismo Il Rosciolò;restaurant;;;;;;;;
 Bar;cafe;;;;;;;;
 Piadina Più e pizza Zaza';fast_food;;;;;;;;
+Il Petalo Rosa;;florist;;;;;;;
 Sporting Bar;cafe;;;;;;;;
+Edicola;;books;;;;;;;
 Pizza Zazà - Piadina;fast_food;;;;;;;;
+Il Fornaio;;bakery;;;;;;;
+Belle Epoque;;gift;;;;;;;
 Il golosone;restaurant;;;;;;;;
 Immagine Uomo;;hairdresser;;;;;;;
+Panificio Ponte;;bakery;;;;;;;
 Ponte;cafe;;;;;;;;
+Merceria - abb.;;clothes;;;;;;;
 Kinky Bar;cafe;;;;;;;;
 Bar;bar;;;;;;;;
 Self-service;restaurant;;;;;;;;
@@ -120,6 +168,7 @@ Sangallo Palace;restaurant;;;;;;;Via Masi;9
 Pub;pub;;;;;;;;
 Bar;cafe;;;;;;;;
 Remo parrucchiere per signora;;hairdresser;;;;;;;
+Lombardi macelleria;;butcher;;;;;;;
 Relais Colle del Sole;restaurant;;;;;;;Strada Aeroporto Sant'Egidio - Ripa;5
 Autogrill;cafe;;;;;;;Strada Statale 318 di Valfabbrica;
 Locanda del Colle;restaurant;;;;;;;;
@@ -128,42 +177,74 @@ Ristorante il Postiglione;restaurant;;;;;;;;
 Rock'N'Roll Club;pub;;;;;;;;
 Centova Caffé;cafe;;;;;;;Viale Enrico Berlinguer;1
 Bar Grifetto;cafe;;;;;;;;
+Carni e Salumi;;butcher;;;;;;;
 L'Angolo del Caffé;cafe;;;;;;;Via della Madonna Alta;121
 Chiorri Luciano;;hairdresser;;;;;;Via della Madonna Alta;115
+Crocioni;;car_repair;;;;;;;
+Original Marines;;clothes;;;;;;;
 L'acciuga;restaurant;;;;;;;;
+Gommista;;car_repair;;;;;;;
+Lancia;;car_repair;;;;;;;
+Radiatori auto - vend. e riparaz.;;car_repair;;;;;;;
 Sushi Wok;restaurant;;;;;;;;
+0-12 Benetton;;clothes;;;;;;;
 Il Vizio della Pizza;fast_food;;;;;;;;
 Mama Bar;bar;;;;;;;;
 La Riva rist.;restaurant;;;;;;;;
 Aix pizz. rist.;restaurant;;;;;;;;
 Bar;cafe;;;;;;;;
+Carni;;butcher;;;;;;;
+Lambrino;;clothes;;;;;;;
 Pizzicheria Elce;bar;;;;;;;;
 MastroPizza;restaurant;;;;;;;Via Pievaiola;166
+B.M.Z. Carrozzeria;;car_repair;;;;;;;
+Gommista;;car_repair;;;;;;;
+Carrozzeria Mattelli;;car_repair;;;;;;;
 Bar;bar;;;;;;;;
 Kebab;fast_food;;;;;;;;
 T-Trane;pub;music;;;;;;Borgo XX Giugno;44
 L'Emporio Sulla Strada;fast_food;;;;;;;Borgo XX Giugno;25
+Ticchioni sport;;clothes;;;;;;;
 Bar Cortonese;bar;;;;;;;;
+Moulin Rouge;;clothes;;;;;;;
+Mondadori Bookstore;;books;;+390755008173;;;;Via Cortonese;131
+CDR moda;;clothes;;;;;;;
 Cafè Sant'Ercolano;cafe;;;;;;;;
+CO.FO.PA.;;bakery;;;;;;;
 Pizzeria Mediterranea;restaurant;;;;;;;Via Guglielmo Marconi;11
+Sartoria;;clothes;;;;;;;
 Pizzeria Braccio di ferro;restaurant;;;+39 0753 751074;;https://www.facebook.com/606975223308308;;Via Cooperativa;20
 Doc - Bar edicola ricevitoria;cafe;;;;;;;;
 Bar - Pasticceria;bar;;;;;;;;
+Merceria;;clothes;;;;;;;
 Bar;cafe;;;;;;;;
+Intimo m/f;;clothes;;;;;;;
+Fiorucci pasticceria - panificio;;bakery;;;;;;;
 Nicoletta;;hairdresser;;;;;;;
+Arte Bianca - panif. pasticc. gastronomia;;bakery;;;;;;;
 St. James Gate;pub;;;;;;;;
+Idea Fiori;;florist;;;;;;;
 Caffetteria Torri;cafe;;;;;;;;
 Bar;cafe;;;;;;;;
 Pizzidea;fast_food;;;;;;;;
+Pagana gioielli;;jewelry;;;;;;;
+RR;;clothes;;;;;;;
 Pizzeria Sette Rioni;restaurant;;;+39 0755 149874;;https://www.facebook.com/467803123404810;;Via del Motore;18
+L'Angolo del Fiore;;florist;;;;;;;
 Bambù;restaurant;;;+39 075 393612;;;;Via Alessandro Manzoni;292
 Decò ristorante;restaurant;;;;;;;;
+Fruit Joy;;greengrocer;;;;;;;
 Funny Bar;cafe;;;;;;;;
 Biancorosso;restaurant;;;;;;;;
+Veterinario;;pet;;;;;;;
+Ford service;;car_repair;;;;;;;
+Bosh service;;car_repair;;;;;;;
 Bar;bar;;;;;;;;
 Chilometro 93;bar;;;;;;;;
 Bar;cafe;;;;;;;;
 Manu;bar;;;;;;;;
+Herbie;;clothes;;;;;;;
+Verdi Voglie;;florist;;;;;;;
 Piadina 4U;fast_food;;;+39 075 397216;;;;;
 Pizza In;fast_food;;;;;;;Via Pinturicchio;11
 Bar Tender;bar;;;;;;;Piazza Umbria Jazz;1
@@ -189,9 +270,16 @@ Nicolini Bar Pasticceria;bar;;;;;;;;
 Special Bar;bar;;;;;;;;
 Bar Tre Stelle;bar;;;;;;;;
 BuoneNuove rist.;restaurant;;;;;;;;
+Gatti;;bakery;;;;;;;
 Bar mokambo;cafe;;;;;;;Via dei Filosofi;6
+Palmiro;;clothes;;;;;;;
+Magia Verde;;florist;;;;;;;
 Bar Europa;bar;;;;;;;;
+Autofficina La tecnica perfetta;;car_repair;;;;;;;
 La Rosetta;restaurant;;;;;;;Piazza Italia;19
+Luisa Spagnoli;;clothes;;;;;;Corso Pietro Vannucci;43
+Biagini;;jewelry;;;;;;;
+Bubble;;clothes;;+39 075 572 6648;;;;Via Guglielmo Calderini;10
 La Forchetta;restaurant;;;;;;;;
 Dalla Bianca;restaurant;;;;;;;Via Piantarose;13/14
 The Chocolate Bar;bar;;;;;;;;
@@ -211,13 +299,18 @@ La Taverna;restaurant;;;;;;;;
 Stuzzicheria del Grifo;bar;;;;;;;Piazza Danti;23
 Bar Duomo;cafe;;;;;;;Piazza Danti;29
 Bar Centrale;cafe;;;;;;;Piazza IV Novembre;35
+Lacoste;;clothes;;;;;;Piazza IV Novembre;37
 Merlin's;restaurant;;;;;;;Via del Forno;19
+Calzedonia;;clothes;;;;;;Corso Pietro Vannucci;38
 Caffe di Perugia;restaurant;;;;;;;Via Giuseppe Mazzini;10
 Mercato Vianova;restaurant;;;;;;;Via Giuseppe Mazzini;15
+Intimissimi;;clothes;;;;;;Corso Pietro Vannucci;58
+United Colors of Benetton;;clothes;;;;;;Corso Pietro Vannucci;84/92
 Blitz Caffè;cafe;;;+39 075 8626090;;;;Corso Pietro Vannucci;99
 Gelateria Veneta;cafe;;;;;;;Piazza Italia;20
 Pascia;fast_food;;;;;;;;
 Snack Bar;bar;;;;;;;Via Giuseppe Mazzini;
+Foot Locker;;shoes;;;;;;Corso Pietro Vannucci;29
 Da Cesarino;restaurant;;;+39 0755728974;;;;Piazza IV Novembre;4
 King's Corner;bar;;;;;;;;
 Istanbul kebab;fast_food;;;;;;;;
@@ -236,9 +329,11 @@ Bar Gold;cafe;;;;;;;Via dei Priori;7
 Osteria dell'Olmo;restaurant;;;;;;;;
 Brizi;restaurant;;;;;;;Via Ariodante Fabretti;75
 La Paninoteca;bar;;;;;;;Corso Giuseppe Garibaldi;52
+Perugia Fumetti;;books;;;;;;;
 Stile Donna;;hairdresser;;;;;;;
 Julia;fast_food;;;;;;;;
 Bar Nico;bar;;;;;;;;
+A Posto;;car_repair;;;;;;;
 Pizzeria Gi-Bi;restaurant;;;;;;;Via della Concordia;22
 Gatto Nero;restaurant;;;+39 075 31783;;https://www.facebook.com/gattoneropg/;;Via della Pallotta;18
 Parrucchiere per uomo Franco & Luigi;;hairdresser;;;;;;;
@@ -246,35 +341,49 @@ Luca;bar;;;;;;;;
 Manzoni;restaurant;;;;;;;;
 Bar Commercio;bar;;;;;;;;
 La Dolce Vita;restaurant;;;;;;;;
+Margiacchi lib. universitaria;;books;;;;;;;
+Busatti;;clothes;;;;;;;
 Shanghai;restaurant;;;;;;;;
 Paciotti - Pizzeria;fast_food;;;;;;;Via Ariodante Fabretti;1
 Pettirossi Enzo;;hairdresser;;;;;;Via Ariodante Fabretti;87
 Rosticceria Anastasia;fast_food;;;;;;;;
 Antico Caffè;cafe;;;;;;;;
 Italian Burger;fast_food;;;;;;;Via Corcianese;186
+Autofficina Elce;;car_repair;;;;;;;
 Cibus rist. piz.;restaurant;;;;;;;;
 Samarcanda;bar;;;;;;;;
+Baldoni;;hardware;;;;;;Via Angelo Morettini;61
 Pane al Pane;bar;;;;;;;;
+Outlet dell'Abbigliamento;;clothes;;;;;;;
 Ristorante Pizzeria AI Thebris;restaurant;;;;;;;Via Val di Rocco;56
 Alunni;cafe;;;;;;;;
 I Malavoglia rist. pizz.;restaurant;;;;;;;;
 Thebris Café;bar;;;;;;;;
 Bella Ischia;restaurant;;;;+39 075 528 7719;;;Via Pietro Soriano;41
+Carrozzeria Casaglia;;car_repair;;;;;;;
 San Lorenzo;restaurant;;;;;;;Piazza Danti;19
 Jacobar;cafe;;;;;;;;
 Corner Bistrot;restaurant;;;;;;;Via Gaetano Donizetti;91
 DoReMiFa Wok-Sushì-Teppanyakì;restaurant;;;;;;;Via Gerardo Dottori;103
 Umbrò;restaurant;;;+39 075 5727809;;https://www.facebook.com/umbrosocial/;;Via Sant'Ercolano;4
 Piadina4You;fast_food;;;;;;;Via Cortonese;7/d
+Dolce Perugia;;bakery;;;;;;Via Tomaso Albinoni;56
+Perugia 2 Carni;;butcher;;;;;;Via Tomaso Albinoni;50
+Italfrutta;;greengrocer;;;;;;Via Tomaso Albinoni;48
+CO.FO.PA.;;bakery;;;;;;Via Battista Pergolesi;19
 La Piccola Loggia;restaurant;;;;;;;Via Gerardo Dottori;33
+Dolci Tentazioni;;bakery;;;;;;;
 Bar mimosa;bar;;;;;;;;
 Bar Gelateria Oasi;bar;;;;;;;Via Battista Pergolesi;121
 Bar Pellas;bar;;;;;;;;
 Yume;restaurant;;;;;;;Via Gustavo Benucci;92
+Revisioni Auto C.A.R.;;car_repair;;;;;;;
+Tofanelli;;hardware;;;;;;;
 Da Umbro;bar;;;;;;;;
 Self-service;fast_food;;;;;;;;
 Osteria Arco Etrusco;restaurant;;;;;;;Via Ulisse Rocchi;36
 Nadir;restaurant;;;;;;;;
+Bonucci;;clothes;;;;;;;
 Il Vespertino;restaurant;;;;;;;Via del Discobolo;42
 Osteria Borgo Fé;restaurant;;;;;;;;
 Ènonè wine bar;restaurant;;;;;;;;
@@ -283,10 +392,13 @@ Due di Picche;pub;;;;;;;Via Gustavo Benucci;200
 McDonald's;fast_food;;;;;;;Via Trasimeno Ovest;2d
 Braceria La Torre;restaurant;;;;;;;Via Alessandro Manzoni;219/a
 Osteria del ghiottone;restaurant;;;+39 075 572 7788;;;;Via Cesare Caporali;12
+Stafissi;;optician;;;;;;;
+Carrozzeria Eugubina Di Pannacci Giancarlo;;car_repair;;+39 075 573 6362;;;;Via Eugubina;85
 Dolcerie2;bar;;;;;;;Via Palermo;108
 Rubbagalline;restaurant;;;;;;;;
 Testone;fast_food;;;;;;;Piazza Matteotti;24
 Testone;fast_food;;;;;;;Strada Settevalli;493
+L'Erba Voglio - cartolibreria;;books;;;;;;Via Annibale Vecchi;72
 Bar Residence;bar;;;;;;;Strada Santa Lucia;6/7
 Al Tartufo;restaurant;;;;;https://www.facebook.com/AlTartufoPerugia/;;Via Ulisse Rocchi;4
 Il Pirata;fast_food;;;;;;;;
@@ -296,12 +408,18 @@ Porca Vacca;fast_food;;;;;porcavaccaperugia;porcavaccaperugia;Via Campo di Marte
 Via della Rupe;bar;;;;;;;;
 Happy;bar;;;;;;;;
 La fame - vineria e cucina;restaurant;;;+39 075 372 5093;;;;Via della Viola;56
+Terrae - laboratorio di ceramica;;gift;;;;;;Via Cartolari;20
 Pizza E Musica;restaurant;;;+39 348 244 91 25;;;;Via della Madonna;5
+Vintage Show;;clothes;;;;;;Via Cartolari;12
 Coffee and Cigarette;cafe;;;+39 075 465 9878;;;;Via Galeazzo Alessi;48
+Rinaldo Gerbi;;butcher;;+39 075 572 1390;;;;Piazza Matteotti;13
+Smooth Kicks;;clothes;;+39 075 573 3011;;;;Via Baglioni;52
 Punto di Vista;restaurant;;;;;;;Viale Indipendenza;2
 Loft Botanica;cafe;;;;;;;Via dei Priori;6
 Secret;restaurant;;;;;;;Via dei Priori;36
 Fortebraccio;cafe;;;;;;;Piazza Braccio Fortebraccio;
+Casa del Fiore;;florist;;+39 075 572 4723;;;;Via Pinturicchio;86
+Skechers;;shoes;;;;;;Via Cesare Fani;18
 Il Cedro Kebab;fast_food;;;;;;;Via Ulisse Rocchi;37
 Ararat Kebab;fast_food;;;;;;;Via Ulisse Rocchi;37
 Shake;bar;;;;;;;Via Ulisse Rocchi;
@@ -310,6 +428,9 @@ Rosso Vino Pg;restaurant;;;;;;;Corso Giuseppe Garibaldi;16
 Sb Parrucchiera di Silvia Bisello;;hairdresser;;+39 075 46667;;;;Via Annibale Vecchi;26
 Dempsey's Perugia;bar;;;;;;;Piazza Danti;19
 Shamrock Irish Pub;pub;;;;;;;;
+Intimissimi Uomo;;clothes;;;;;;Corso Pietro Vannucci;59
+Max Mara;;clothes;;+39 075 573 3740;;;;Corso Pietro Vannucci;60-62-64
+Falconeri;;clothes;;+39 075 572 1253;;;;Corso Pietro Vannucci;54
 Parrucchieria Alunni Esposto Sabrina;;hairdresser;;;;;;Via Pinturicchio;52
 Taverna del Grifo;restaurant;;;;;;;Via del Maneggio;6
 Pizzidea;fast_food;;;+39 075 573 0573;;;;Via Ariodante Fabretti;
@@ -319,16 +440,33 @@ Il Caffè dell'Università;cafe;;;+39 075 573 0832;;;;Via Ariodante Fabretti;95
 Pelletterie;cafe;;;+39 075 572 4922;;;;Via Galeazzo Alessi;18
 Ristorante del tennis;restaurant;;;+39 075 34749;;;;Via Bonfigli;
 La Pampanelleria;fast_food;;;;;;;Borgo XX Giugno;16
+Ambrosiana Pasticceria e Panetteria;;bakery;;;;;;;
 Borgo 206;cafe;;;;;;;;
 Miramonti;restaurant;;;;;;;Corso Cavour;
+Laboratorio Orafo Manugio;;clothes;;;;;;Corso Cavour;190
+Military Shop - Abbigliamento Militare;;clothes;;;;;;Corso Cavour;146
 Barrafra;bar;;;+39 0573 3146;;;;Corso Cavour;132
+Mr Sneakers Perugia;;shoes;;+39 075 573 4054;;;;Corso Cavour;116
+Libreria Cavour Esoterica;;books;;+39 075 572 9198;;;;Corso Cavour;79
+Mad Tea Perugia;;jewelry;;;;;;Corso Cavour;73
 Enone;restaurant;;;+39 075 572 1950;;;;Corso Cavour;61
 Sole Mio;restaurant;;;;;;;Corso Cavour;90
+Ottici;;optician;;+39 075 572 4594;;;;Corso Cavour;52
+Barone Distributions SRL;;clothes;;+39 075 572 6135;;;;Via Oberdan;30
 Storie Perugine;restaurant;;;+39 075 372 1059;;;;Corso Cavour;46
 La Birroteca;restaurant;;;;;;;Corso Cavour;11
+Aisa Shop;;clothes;;+39 075 572 6944;;;;Corso Cavour;18
+Cappelleria;;clothes;;+39 075 573 0643;;;;Corso Cavour;2
+SCOUT;;clothes;;+39 075 572 6870;;;;Via Oberdan;52
 Baba Burgers & Food Lab;fast_food;;;+39 075 572 8454;;;;Via Oberdan;35
+Smooth Perugia Italy;;clothes;;+39 075 500 8679;;;;Via Oberdan;13
+Optical Caso;;optician;;+39 075 573 1598;;;;Via Oberdan;46
+Oliver Coin;;clothes;;+39 075 572 7405;;;;Via Oberdan;24
+Swarovski Boutique Perugia - Centro Storico;;jewelry;;+39 075 722690;;;;Piazza Matteotti;35
 Antica Latteria;cafe;;;+39 075 572 4124;;;;Via Baglioni;5
+Imperial;;clothes;;;;;;;
 Panciotto;fast_food;;;;;;;Piazza Matteotti;40
+Ottica Galli 1952;;optician;;;;;;Via Baglioni;26/28
 Bar H;bar;;;;;;;Via Giuseppe Lunghi;
 Agorà Cafè;bar;;;;;;;;
 "Bar ""Rendez-vous""";bar;;;;;;;;
@@ -338,8 +476,10 @@ Taverna 36;restaurant;;;;;;;;
 La Spigolatrice;restaurant;;;;;;;;
 Bar dello Sport;bar;;;;;;;;
 Doner kebab;fast_food;;;;;;;;
+Auto Idea;;car_repair;;+39 075 572 8276;;;;Via San Giuseppe;27
 il Parterre;pub;;;;;;;;
 Caffé Baglioni;cafe;;;+39 075 573 4362;;;;Via Baglioni;30
+STILE Quality Research;;clothes;;;;;;;
 Al Caffe;cafe;;;;;;;Piazzale Europa;7
 Aprile;cafe;;;;;;;Via della Pallotta;28
 Bar Filosofi;cafe;;;+39 075 33729;;;;Via dei Filosofi;76/l
@@ -347,22 +487,38 @@ La Sera;restaurant;;;+390755454490;;;;Viale Tazio Nuvolari;19
 Michele e co.;restaurant;;;;;;;;
 IL Caldaro;restaurant;;;;;;;Strada della Bruna;32
 Osteria Dallo Zio;restaurant;;;;;;;;
+Ferramenta Tei;;hardware;;+39 0755005155;;;;Via Martiri dei Lager;15
+StarShop;;books;;;;;;;
 Bar Kappa;cafe;;;;;;;;
 Caffettino;cafe;;;;;;;;
 Rataplan;bar;;;;;;;;
 Barbershop;;hairdresser;;;;;;Via Ulisse Rocchi;72
+Ferramenta Ciurnella Giuseppe Sas;;hardware;;;;;;Via Ulisse Rocchi;17
+Officina Meccanica Due Emme;;car_repair;;;;;;;
 Non solo caffé;cafe;;;;;;;;
+Novatrade;;pet;;;;;;Via Campo di Marte;3/1
 Ristorante Sakura;restaurant;;;;;;;;
 Bar Dafne;cafe;;;;;;;;
 Bad King pizz.;restaurant;;;;;;;;
 Cocote;restaurant;;;;;;;Via Appia;3
+Salone Del Cane;;pet;;;;;;Via Cesare Beccaria;7
 Piadina 4u;fast_food;;;;;;;;
+Il Mercatino di Settevalli;;clothes;;;;;;;
+Bragiola s.p.a;;stationery;;;;;;Via della Pallotta;38
+Ricami Veronica;;clothes;;;;;;Corso Pietro Vannucci;61
 Caffe Vannucci;cafe;;;;;;;Corso Pietro Vannucci;61
 Parrucchieri Donna In;;hairdresser;;;;;;Via Mentana;32
 L'equipe;;hairdresser;;;;;;;
+Lucertini;;clothes;;;;;;;
 La Nuit;restaurant;;;;;;;;
+Luisa Spagnoli;;clothes;;;;;;;
 Bar Village;cafe;;;+39 327 9983955;;;;Via Francesco Innamorati;4
+Ottica le pupille;;optician;;;;;;Via Mario Angeloni;74b
+Poltronesofà;;furniture;;;;;;Via Corcianese;218o
 Family Cafè Di Bottini Lucia & C.;bar;;;;;;;Strada Cenerente - Colle Umberto;21
+Arcaplanet;;pet;;;;;;Via Cipriano Piccolpasso;1
+Stile Gioiello;;jewelry;;;;;;Strada Trasimeno Ovest;7
+L'Isola dei Tesori;;pet;;;;;;Via Madonna Alta;142
 I 28 Etruschi;restaurant;;;;;;;;
 Trattoria Romana;restaurant;;;;;;;;
 Living Café;cafe;;;;;;;;
@@ -376,6 +532,9 @@ Norcineria;bar;;;;;;;;
 Pizzeria Oasi;restaurant;;;+39 371 166 0089;;;;Via Primo Maggio;29
 Mezzetti;cafe;;;;;;;strada tuderte;77/A/B
 Allegro;fast_food;;;;;;;;
+Forno Fontana;;bakery;;+390755735060;;;;Via Ulisse Rocchi;28
+Autofficina B.M.B.;;car_repair;;+39 0755270508;;;;Via Giacomo Pantaleoni;28
+Ronca Bruno e Figli Ortofrutta;;greengrocer;;+39 075 30361;;;;Piazzale Anna Frank;24
 Gran VariEtà;restaurant;;;;;https://www.facebook.com/granvarieta.ita/;;Via Mentana;24
 Vino & Gusto;cafe;wine;;;;;;Via Atalanta;25
 Pizzeria Pietrino;restaurant;;;+39 075 9662925;;https://www.facebook.com/pizzeriapietrino/;;Piazza Gabriele D'annunzio;9
@@ -384,11 +543,13 @@ Pizzeria Piadidea;restaurant;;;+39 075 46738;;https://www.facebook.com/piadidea/
 Birreria Quei bravi ragazzi;pub;;;;;;;Corso Cavour;62
 Postogiusto;cafe;;;;;;;Piazza Cavallotti;1
 Betti Bar;bar;;;;;;;Strada San Marco - Cenerente;127
+152 By Ticchioni;;clothes;;;;;;;
 Crudo;restaurant;;;;;;;Piazza Della Repubblica;
 Locanda del Bartoccio;restaurant;;;;+39 075 5727453;;;Piazza Matteotti;39
 Il Giurista;restaurant;;;;;;;Via Bartolo;30
 Osteria A Priori;restaurant;;;;;;;;
 Locanda Del Bartoccio;restaurant;;;;;;;;
+R.B. Elettrauto;;car_repair;;;;;;;
 Acconciature Duoidea;;hairdresser;;;;;;Via Donato Bramante;4
 Pizza Magic;restaurant;;;+39 075 572 5120;;;;Via Eugubina;48b
 Marco Barber;;hairdresser;;;;;;Via Eugubina;157a
@@ -398,6 +559,7 @@ Che tajo;fast_food;;;;;;;;
 Bar Quintana;bar;;;;;;;;
 Un Diavolo Per Capello di Ilenia Costantini;;hairdresser;;+393498442706;;;;Via Giovanni Amendola;106
 Little Sicily;bar;;;;;;;;
+Autofficina Bastianelli;;car_repair;;+39 075 393018;;https://www.facebook.com/AutofficinaBastianelli/;;;
 Circolo ARCI Balanzano;cafe;;;;;;;;
 Il Ritrovo del Grifo;restaurant;;;;;;;Via Franco D'Attoma;
 DAJE;restaurant;;;+39 075 867 4275;;https://www.facebook.com/DAJEE/;https://www.instagram.com/daje_degustazioni;Via Nicola Danzetta;5
@@ -405,15 +567,22 @@ Maghera;restaurant;;;;;;;;
 CutStyle;;hairdresser;;;;;;Via Eugubina;2b
 Café Timbuktu;restaurant;;;+39 3290703573;;;;Via Nicola Danzetta;22
 Ami Sara;cafe;;;+39 075 3750584;;;;Via Mentana;39
+Mandrelli;;clothes;;;;;;;
 Little Prince;pub;;;;;https://www.facebook.com/littleprincepub;;Via Settevalli;564
+Carrozzeria Moretti Leonardo;;car_repair;;;;;;;
 Bimbobar;cafe;;;;;;;;
 Caffè Vulcano;cafe;;;;;;;;
 La Botteghina;cafe;;;;;;;;
+Würth;;hardware;;;;;;;
+Oppiarelli;;furniture;;;;;;;
 Bar GimKèBulo;cafe;;;+39 0755918169;;https://www.facebook.com/gimkebulo/;;Via Giacomo Puccini;73
+Pagnottini Paola Calzature Pelletterie;;shoes;;+39 075691140;;;;Via Giacomo Puccini;79
 Locanda del Morlacchi;restaurant;;;+39 0754651240;;https://www.facebook.com/locandadelmorlacchi;;Via Del Verzaro;39
 Caffè Arco;cafe;;;;;;;Via Maestà delle Volte;11
 Caffè Morlacchi;cafe;;;+39 0758501130;;;;Piazza Francesco Morlacchi;6
+Stranger's Corner;;jewelry;;+39 0755720977;;https://www.facebook.com/strangerscorner/;https://www.instagram.com/strangers_corner1967/;Piazza Cavallotti;9
 Barbiere Coletti Renzo;;hairdresser;;+39 0755724933;;;;Piazza Cavallotti;8
+Doppelgänger;;clothes;;+39 075 375 3365;;;;Corso Pietro Vannucci;21/22
 L'Officina;restaurant;;;;;;;;
 Caffè Zero;cafe;;;;;;;;
 Pizzeria Bebeto;restaurant;;;;;;;;
@@ -425,40 +594,60 @@ Take Off San Francisco;cafe;;;;;;;;
 Business Lounge;pub;;;;;;;;
 Piadina+;fast_food;;;;;;;;
 Pizza Zazà;fast_food;;;;;;;;
+Officina dell'Autocarro;;car_repair;;;;;;;
+Monni e Betti;;car_repair;;;;;;;
+Abbigliamento Professionale;;clothes;;;;;;;
 Bar Life;restaurant;;;+39 0755 736216;;https://www.facebook.com/1064722096974453;;Via Leon Battista Alberti;57
 Pizzicheria Perugia;restaurant;;;+39 075 43819;;https://www.facebook.com/334747203772314;;Viale Orazio Antinori;44
 Impastata Guasta Piazza Morlacchi;restaurant;;;+39 0755095058;;;;Piazza Francesco Morlacchi;26
+Garage 79;;car_repair;;;;;;;
+Carrozzeria Curti;;car_repair;;;;;;;
 Kebab Beirut;fast_food;;;;;;;;
 L'Orselli;restaurant;;;;;;;;
 Roadhouse;restaurant;;;;;;;Viale Giovanni Perari;5
+Conad Petstore;;pet;;;;;;;
+Würth;;hardware;;;;;;;
+Arcaplanet;;pet;;;;;;;
+Consauto centro revisioni auto;;car_repair;;;;;;;
 Cupa Cupa;restaurant;;;;;;;;
 L'Attaccabrighe;restaurant;;;;+39 075 372 7072;https://www.facebook.com/AttaccabrighePerugia;;Strada Pievaiola;246
 Pepenero;restaurant;;;+39 075 528 9096;;;;Via Gaetano Donizetti;91L
 Lo Chalet;bar;;;;;;;;
 Civico 22;;hairdresser;;;;;;;
 Tankard pizzeria;restaurant;;;;;;;;
+Wally;;clothes;;;;;;;
 Caffè del Banco;bar;;;;;;;;
+Libreria delle volte;;books;;;;;;;
+Grifovet Petshop;;pet;;;;;;;
 Fermento;restaurant;;;;;;;Via Gustavo Benucci;73
+OVS;;clothes;;;;;;Via Luigi Rizzo;15/31
 Verace;restaurant;;;;+393517716021;veraceperugia;verace_pg;Via Cartolari;2
 Maramao;restaurant;;;;+39 075 372 0740;;;Via dei Priori;55
+Mannaggia - libri da un altro mondo;;books;;;;;;Via Cartolari;8
 Mezza Luna;restaurant;;;;;;;;
 La rotonda;cafe;;;;;;;;
+Copisteria universitaria;;stationery;;;;;;;
 OBCZ;public_bookcase;;;;;;;;
 OBCZ;public_bookcase;;;;;;;;
 OBCZ;public_bookcase;;;;;;;;
 La moglie ubriaca;bar;;;;;;;;
 Due cento grammi;restaurant;;;;;;;;
 Revò;cafe;;;;;;;;
+Cantarelli;;clothes;;;;;;;
 Bandeja - food & drink;cafe;;;;;;;Via Guido Rossa;34
 Trattoria Oberdan;restaurant;;;;;https://www.facebook.com/osteriaventunoperugia;;Via Guglielmo Oberdan;35-37
+Telos;;clothes;;;;;;;
 Tripaldi;cafe;;;;;;;Via della Pallotta;13a
 omá;cafe;;;+39 075 545 3486;;;;Via dei Priori;81
+Stones Corner;;jewelry;;+39 075 573 3551;;;;Piazza Cavallotti;4
 Lezioni di Greco;restaurant;;;;;;;;
+Panetteria Il Forno di Elce di Fazio Salvatore;;bakery;;;;;;Via Annibale Vecchi;31
 Creperia Smile;fast_food;;;;;;;Piazza Francesco Morlacchi;3
 Piada & Delizie;fast_food;;;;;;;Piazza Francesco Morlacchi;5
 I Parrucchieri s.n.c di Tosti e Lolli;;hairdresser;;;;;;Strada Ponte Felcino - Ponte Pattoli;13H
 Gnammeria da Giò;restaurant;;;+39 075 388432;;http://www.facebook.com/gnammeria;;Via Giovanni Verità;3/7
 La Risulta;restaurant;;;;;https://www.facebook.com/larisulta/;;Via Alessandro Manzoni;214
+PopUP;;books;;;;;;;
 Spuntini;fast_food;;;;;;;;
 Pokér;fast_food;;;;;;;Corso Cavour;34
 Porco matto;fast_food;;;;;;;Corso Cavour;40
@@ -473,21 +662,31 @@ La bottega di Ali Akbar;fast_food;convenience;;;;;;Via Pinturicchio;7
 Bar Cavaliere;bar;;;;;;;;
 Garibaldino;restaurant;;;+39 320 698 3859;;;;Corso Giuseppe Garibaldi;32
 Tabaccheria 18;cafe;;;;;;;;
+Roscini;;car_repair;;;;;;;
 Bar Boccaccio;cafe;;;;;;;;
 Sandwich Club Barton Park;restaurant;;;;;;;Viale Giovanni Perari;13
+La Piazzetta del pane;;bakery;;;;;;;
 RISTORANTE ROAD 318;restaurant;;;;;;;;
+Carolbaby;;shoes;;;;;;Via della Madonna Alta;111
+La Frutteria di Leo;;greengrocer;;;;;;Via della Madonna Alta;115
 Mr. Norcy;fast_food;;;;;Mr.norcy;;;
 Elfo's Pub;bar;;;;;;;;
 Bastik Caffe;cafe;;;;;;;;
 Bar Tabacchi Corsini;bar;;;+39 075 500 1140;;;;Via Colli Euganei;
+La Bottega dell'Usato;;clothes;;;;;;Via Ferdinando Gregorovius;45
 Il porco rosso;bar;;;;;ilporcorossocircoloarci;;Via Galeazzo Alessi;1
 I Loggi;restaurant;;;;;;;;
 Deba Sushi;restaurant;;;;;;;;
+Bata;;shoes;;+39 075 5996946;;;;Via della Valtiera;81
 Doppio Malto;pub;;;+39 075 3730288;;;;Via della Valtiera;81
+H&M;;clothes;;800 599155;;;;;
+I love abitini;;clothes;;;;;;;
 Galera Cocktail Room;bar;;;;;;;Via Gaetano Donizetti;91
 Handmade Café;restaurant;;;;;;;;
 Refill Cofee Bar;cafe;;;;;;;;
+Smooth;;clothes;;;;;;;
 La Casetta;restaurant;;;;;;;;
+La Libreria Grande;;books;;;;;;;
 La Gitana;restaurant;;;;;;;;
 McDonald's;fast_food;;;;;;;Via Gerardo Dottori;105
 Canto Sesto;restaurant;;;;;;;;
@@ -495,6 +694,8 @@ Mensa Universitaria;restaurant;;;;;;;Via Alessandro Pascoli;23
 Jumbo Bar;bar;;;;;;;;
 Tosti Total Beauty;;hairdresser;;;;;;;
 Le Querce;cafe;;;;;;;;
+Arredamenti Regnicoli;;furniture;;;;;;Via della Valtiera;75
+Società Agricola Garden La Serra;;florist;;;;;;Via Pievaiola;94
 Bar Circolo ARCI Madonna Alta;cafe;;;;;;;;
 La Luna nel Pozzo;restaurant;;;;;;;;
 McDonald's;fast_food;;;;;;;;
