@@ -1,5 +1,58 @@
 # Messaggi da inviare
 
+## 2026-11-29
+
+### L'insolito Caffè (bar)
+
+- Telefono: +39 075 5898021
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/l-insolito-caffe-69e5/
+- Prima di inviare: cerca "L'insolito Caffè Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato L'insolito Caffè online e non ho trovato un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/l-insolito-caffe-69e5/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Ristorante Altromondo (ristorante)
+
+- Telefono: +39 075 5726157
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/ristorante-altromondo-e18a/
+- Prima di inviare: cerca "Ristorante Altromondo Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Ristorante Altromondo online e non ho trovato un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/ristorante-altromondo-e18a/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bubble (negozio)
+
+- Telefono: +39 075 572 6648
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bubble-b730/
+- Prima di inviare: cerca "Bubble Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Bubble online e non ho trovato un sito suo, dove mostrare prodotti, orari e contatti. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/bubble-b730/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-11-28
 
 ### Bar 4 Torri (bar)

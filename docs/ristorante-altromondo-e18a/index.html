@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ristorante Altromondo – Bozza di sito</title>
+<meta name="description" content="Bozza non ufficiale di sito web per Ristorante Altromondo.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --oven:#1f1b19;
+  --tomato:#b5321f;
+  --basil:#2f5d3a;
+  --cheese:#f2c14e;
+  --base:#fff8ee;
+  --muted:#5c524c;
+  --white:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;
+  background:var(--base);
+  color:var(--oven);
+  line-height:1.6;
+  font-size:17px;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--basil);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--oven);color:var(--base);padding:10px 16px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+
+header{background:var(--oven);color:var(--base);padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;font-weight:700;color:var(--cheese)}
+nav a{margin-left:20px;text-decoration:none;font-size:.95rem;color:#e9dfd1}
+nav a:hover{color:var(--cheese)}
+
+/* Hero */
+.hero{padding:48px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.3rem,6vw,3.7rem);line-height:1.06}
+h1 span{color:var(--tomato)}
+.lead{margin-top:18px;color:var(--muted);max-width:36ch;font-size:1.1rem}
+.btns{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--oven)}
+.btn.primary{background:var(--tomato);border-color:var(--tomato);color:var(--white)}
+.btn.primary:hover{background:#962716;border-color:#962716}
+.btn.ghost:hover{background:var(--cheese);border-color:var(--cheese)}
+
+.pizza{
+  width:min(320px,80vw);aspect-ratio:1;border-radius:50%;margin:0 auto;position:relative;
+  background:
+    radial-gradient(circle at 50% 50%,var(--cheese) 0 62%,transparent 62%),
+    radial-gradient(circle at 50% 50%,var(--tomato) 0 72%,#d9a05b 72% 100%);
+  box-shadow:0 14px 0 rgba(31,27,25,.12);
+}
+.pizza i{position:absolute;width:15%;height:15%;border-radius:50%;background:#8e2417}
+.pizza i:nth-child(1){left:30%;top:24%}
+.pizza i:nth-child(2){left:56%;top:30%}
+.pizza i:nth-child(3){left:38%;top:52%}
+.pizza i:nth-child(4){left:60%;top:56%}
+.pizza i:nth-child(5){left:24%;top:46%;width:11%;height:11%;background:var(--basil)}
+.pizza i:nth-child(6){left:50%;top:44%;width:11%;height:11%;background:var(--basil)}
+
+section{padding:58px 0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px;max-width:55ch}
+
+/* Menu */
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.item{background:var(--white);border-left:6px solid var(--tomato);padding:18px 20px}
+.item:nth-child(even){border-left-color:var(--basil)}
+.item .top{display:flex;justify-content:space-between;gap:10px;font-weight:700}
+.item .price{color:var(--tomato);white-space:nowrap}
+.item p{color:var(--muted);font-size:.95rem;margin-top:4px}
+.note{margin-top:16px;color:var(--muted);font-size:.93rem}
+
+/* Come ordinare */
+.steps{background:var(--basil);color:#fff}
+.steps h2{color:#fff}
+.steps .sub{color:#dbe9de}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+.how div{border:2px solid #7fa488;padding:20px;position:relative}
+.how div::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:16px;background:var(--cheese);color:var(--oven);width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700}
+.how strong{display:block;margin-bottom:4px}
+
+/* Orari */
+.table{max-width:460px}
+.table div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e3d6c2}
+.table div:last-child{border-bottom:0}
+.table span:last-child{color:var(--muted)}
+
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.contact p{margin-bottom:6px}
+.link{color:var(--tomato);font-weight:700}
+
+footer{background:var(--oven);color:#d9cfc2;padding:28px 0;font-size:.92rem}
+footer p{margin-bottom:6px}
+footer strong{color:var(--cheese)}
+
+@media (max-width:720px){
+  .hero .wrap{grid-template-columns:1fr}
+  .pizza{order:-1;width:min(230px,70vw)}
+  nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bozza{background:#fff3c4;color:#3a2c00;text-align:center;padding:8px 12px;font-size:.9rem;font-weight:600}
+</style>
+</head>
+<body>
+<a class="skip" href="#principale">Vai al contenuto</a>
+<div class="bozza">Bozza non ufficiale preparata per Ristorante Altromondo: testi, menu, orari e prezzi sono esempi da verificare con il locale.</div>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Ristorante Altromondo</div>
+    <nav>
+      <a href="#pizze">Il menu</a>
+      <a href="#asporto">Prenotare</a>
+      <a href="#orari">Orari</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="principale">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Cucina genuina, <span>tavoli pieni di sapori</span></h1>
+      <p class="lead">Piatti preparati al momento e un tavolo che ti aspetta. Prenota con una chiamata.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:+390755726157">Prenota un tavolo</a>
+        <a class="btn ghost" href="#pizze">Guarda il menu</a>
+      </div>
+    </div>
+    <div class="pizza" aria-hidden="true" style="background:radial-gradient(circle,#fff 0 52%,#e8dccb 52% 60%,#fff 60% 100%)"></div>
+  </div>
+</div>
+
+<section id="pizze" style="background:var(--white)">
+  <div class="wrap">
+    <h2>Il nostro menu</h2>
+    <p class="sub">Un menu chiaro, con i prezzi sempre visibili e nessuna sorpresa al conto.</p>
+    <div class="menu">
+      <div class="item"><div class="top"><span>Antipasti</span><span class="price">da XX €</span></div><p>Assaggi della casa.</p></div>
+      <div class="item"><div class="top"><span>Primi piatti</span><span class="price">da XX €</span></div><p>Pasta e piatti caldi del giorno.</p></div>
+      <div class="item"><div class="top"><span>Secondi piatti</span><span class="price">da XX €</span></div><p>Carne, pesce o verdure.</p></div>
+      <div class="item"><div class="top"><span>Contorni</span><span class="price">da XX €</span></div><p>Di stagione.</p></div>
+      <div class="item"><div class="top"><span>Dolci</span><span class="price">da XX €</span></div><p>Fatti in casa.</p></div>
+      <div class="item"><div class="top"><span>Bevande</span><span class="price">da XX €</span></div><p>Acqua, vino e birre.</p></div>
+    </div>
+    <p class="note">Nomi, ingredienti e prezzi sono un esempio: li sostituiamo con quelli del tuo locale. Per gli allergeni, il sito può indicare dove trovare le informazioni in negozio.</p>
+  </div>
+</section>
+
+<section id="asporto" class="steps">
+  <div class="wrap">
+    <h2>Come prenotare</h2>
+    <p class="sub">Tre passaggi, senza app e senza registrarsi.</p>
+    <div class="how">
+      <div><strong>Chiama</strong>Prenota il tavolo per l’orario che preferisci.</div>
+      <div><strong>Ti aspettiamo</strong>Troverai il tavolo pronto.</div>
+      <div><strong>Mangia con calma</strong>Piatti preparati al momento.</div>
+    </div>
+  </div>
+</section>
+
+<section id="orari">
+  <div class="wrap">
+    <h2>Orari di apertura</h2>
+    <p class="sub">Orari e giorni di chiusura sempre corretti, anche per ferie e festivi.</p>
+    <div class="table">
+      <div><span>Lunedì</span><span>da confermare</span></div>
+      <div><span>Martedì</span><span>da confermare</span></div>
+      <div><span>Mercoledì</span><span>da confermare</span></div>
+      <div><span>Giovedì</span><span>da confermare</span></div>
+      <div><span>Venerdì</span><span>da confermare</span></div>
+      <div><span>Sabato</span><span>da confermare</span></div>
+      <div><span>Domenica</span><span>da confermare</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti" style="background:var(--white)">
+  <div class="wrap">
+    <h2>Dove siamo</h2>
+    <div class="contact" style="margin-top:22px">
+      <div>
+        <p><strong>Indirizzo</strong></p>
+        <p>Via Cesare Caporali<br>Perugia (PG)</p>
+        <p style="margin-top:14px"><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Ristorante%20Altromondo%20Via%20Cesare%20Caporali%20Perugia">Apri su Google Maps</a></p>
+      </div>
+      <div>
+        <p><strong>Telefono</strong></p>
+        <p><a class="link" href="tel:+390755726157">+39 075 5726157</a></p>
+        <p style="margin-top:14px"><strong>Social</strong></p>
+        <p><span>da confermare</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Dati aziendali</strong><br>
+    [Ragione sociale o nome del titolare] · P.IVA [00000000000]<br>
+    Sede: Via Cesare Caporali, Perugia (PG)</p>
+    <p>Questo sito non raccoglie dati personali e non utilizza cookie: per ordinare basta una telefonata.</p>
+    <p>Bozza non ufficiale preparata per Ristorante Altromondo: nome, menu, orari, prezzi e foto sono esempi o segnaposto e vanno verificati con il locale prima della pubblicazione.</p>
+  </div>
+</footer>
+
+</body>
+</html>
