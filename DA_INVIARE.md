@@ -1,5 +1,58 @@
 # Messaggi da inviare
 
+## 2026-11-30
+
+### Blitz Caffè (bar)
+
+- Telefono: +39 075 8626090
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/blitz-caffe-86f5/
+- Prima di inviare: cerca "Blitz Caffè Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Blitz Caffè online e non ho trovato un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/blitz-caffe-86f5/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Da Cesarino (ristorante)
+
+- Telefono: +39 0755728974
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/da-cesarino-e058/
+- Prima di inviare: cerca "Da Cesarino Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Da Cesarino online e non ho trovato un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/da-cesarino-e058/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Pizzeria Reginella (pizzeria)
+
+- Telefono: +39 075 9664082
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-reginella-bb2d/
+- Prima di inviare: cerca "Pizzeria Reginella Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Pizzeria Reginella online e non ho trovato un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-reginella-bb2d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-11-29
 
 ### L'insolito Caffè (bar)
