@@ -1,5 +1,58 @@
 # Messaggi da inviare
 
+## 2026-12-02
+
+### Dinastia (ristorante)
+
+- Telefono: +39 075 572 4603
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/dinastia-212b/
+- Prima di inviare: cerca "Dinastia Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Dinastia online e non ho trovato un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/dinastia-212b/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Gatto Nero (ristorante)
+
+- Telefono: +39 075 31783
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/gatto-nero-8ff6/
+- Prima di inviare: cerca "Gatto Nero Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Gatto Nero online e non ho trovato un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/gatto-nero-8ff6/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bella Ischia (ristorante)
+
+- Telefono: +39 075 528 7719
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bella-ischia-63b4/
+- Prima di inviare: cerca "Bella Ischia Perugia" su Google. Se ha già un sito suo, NON inviare.
+- Dove inviare: la sua pagina Facebook o Instagram, oppure una telefonata.
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho cercato Bella Ischia online e non ho trovato un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza di sito:
+
+https://lorenzorugini-creator.github.io/locali-bot/bella-ischia-63b4/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-11-30
 
 ### Blitz Caffè (bar)
