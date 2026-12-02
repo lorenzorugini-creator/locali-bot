@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITOLO}}</title>
 <meta name="description" content="{{DESCRIZIONE_META}}">
+{{ROBOTS}}
+{{JSONLD}}
 <style>
 :root{
 {{COLORI}}
@@ -102,11 +104,14 @@ footer strong{color:#fff}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal,.slogan span{opacity:1;transform:none}
 }
+.rate{margin-top:14px;font-weight:700;animation:rise 1s .9s var(--ease) both}
+.bozza{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff3c4;color:#3a2c00;text-align:center;padding:8px 12px;font-size:.88rem;font-weight:600}
 </style>
 <noscript><style>.reveal,.slogan span{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#principale">Vai al contenuto</a>
+{{BANNER}}
 
 <header id="top">
   <div class="wrap">
@@ -123,6 +128,7 @@ footer strong{color:#fff}
     <h1>{{NOME}}</h1>
     <p class="slogan">{{SLOGAN_ANIM}}</p>
     <p class="intro">{{INTRO}}</p>
+    {{VALUTAZIONE}}
     <div class="btns">
       <a class="btn primary" href="{{TEL_HREF}}">Chiamaci</a>
       <a class="btn ghost" href="#servizi">Scopri di più</a>
