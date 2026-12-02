@@ -71,11 +71,48 @@
     "bella-ischia-63b4": {
       "nome": "Bella Ischia",
       "data": "2026-12-02"
+    },
+    "verace-9d73": {
+      "nome": "Verace",
+      "data": "2026-12-02",
+      "esito": "ha_sito",
+      "sito": "https://www.veraceassai.com/"
+    },
+    "gelateria-artigianale-la-terrazza-fb5c": {
+      "nome": "gelateria artigianale la terrazza",
+      "data": "2026-12-02",
+      "esito": "ha_sito",
+      "sito": "https://www.gelaterialaterrazza.it/"
+    },
+    "bar-village-bb0f": {
+      "nome": "Bar Village",
+      "data": "2026-12-02",
+      "variante": "B"
+    },
+    "pizzeria-oasi-bc1b": {
+      "nome": "Pizzeria Oasi",
+      "data": "2026-12-02",
+      "variante": "B"
+    },
+    "pizza-e-musica-3d0c": {
+      "nome": "Pizza E Musica",
+      "data": "2026-12-02",
+      "variante": "A"
     }
   },
   "saltati": [
     "fedy-pizza",
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
-  ]
+  ],
+  "cache": {
+    "un-diavolo-per-capello-di-ilenia-costant-5aaa": {
+      "social": [],
+      "voto": 4.8,
+      "recensioni": 74,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
+    }
+  },
+  "crediti": 18
 }

@@ -2,6 +2,65 @@
 
 ## 2026-12-02
 
+### Bar Village (bar, messaggio B)
+
+- Telefono: +39 327 9983955
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-village-bb0f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Village%20Perugia
+- Su Google: 4,5 stelle, 438 recensioni
+- Pagine social: http://www.facebook.com/pages/The-Village/185510554855737
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Village, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-village-bb0f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizzeria Oasi (pizzeria, messaggio B)
+
+- Telefono: +39 371 166 0089
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-oasi-bc1b/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzeria%20Oasi%20Perugia
+- Su Google: 4,7 stelle, 210 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Pizzeria Oasi, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-oasi-bc1b/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizza E Musica (pizzeria, messaggio A)
+
+- Telefono: +39 348 244 91 25
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizza-e-musica-3d0c/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizza%20E%20Musica%20Perugia
+- Su Google: 4,4 stelle, 87 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,4 stelle su Google con 87 recensioni: complimenti! Ho notato che Pizza E Musica non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizza-e-musica-3d0c/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Verace: https://www.veraceassai.com/
+- gelateria artigianale la terrazza: https://www.gelaterialaterrazza.it/
+
+## 2026-12-02
+
 ### Dinastia (ristorante)
 
 - Telefono: +39 075 572 4603
