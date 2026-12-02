@@ -173,15 +173,9 @@ def tel_href(numero):
     return "tel:+39" + cifre
 
 
-def main():
-    if len(sys.argv) < 2 or not re.fullmatch(r"[a-z0-9-]+", sys.argv[1]):
-        sys.exit("Scrivi il nome della cartella del cliente (solo lettere minuscole, numeri e trattini).")
-    nome_cartella = sys.argv[1]
-    cartella = RADICE / "clienti" / nome_cartella
-    cfg = json.loads((cartella / "cliente.json").read_text(encoding="utf-8"))
-    uscita = RADICE / "docs" / nome_cartella
+def costruisci(cfg, cartella, uscita, bozza=False):
+    """Crea la pagina in uscita/index.html. bozza=True: avviso, niente motori di ricerca."""
     uscita.mkdir(parents=True, exist_ok=True)
-
     nome = cfg["nome"]
     logo = cfg.get("logo", "")
     copiate = set()
@@ -191,12 +185,7 @@ def main():
             copiate.add(f)
         elif f:
             print("ATTENZIONE: file non trovato:", f)
-
-    if logo in copiate:
-        logo_header = '<img src="%s" alt="Logo di %s">' % (esc(logo), esc(nome))
-    else:
-        logo_header = esc(nome)
-
+    logo_header = '<img src="%s" alt="Logo di %s">' % (esc(logo), esc(nome)) if logo in copiate else esc(nome)
     parole = cfg.get("slogan", "").split()
     slogan_anim = " ".join('<span style="--i:%d">%s</span>' % (i, esc(p)) for i, p in enumerate(parole))
     nav = ['<a href="#servizi">Servizi</a>']
@@ -207,18 +196,27 @@ def main():
     if recensioni:
         nav.append('<a href="#recensioni">Recensioni</a>')
     nav.append('<a href="#contatti">Contatti</a>')
-
-    indirizzo = cfg.get("indirizzo", "")
-    citta = cfg.get("citta", "")
-    numero = cfg.get("telefono", "")
+    indirizzo, citta, numero = cfg.get("indirizzo", ""), cfg.get("citta", ""), cfg.get("telefono", "")
     legale = "%s · P.IVA %s<br>Sede: %s, %s" % (
-        esc(cfg.get("ragione_sociale", nome)),
-        esc(cfg.get("piva", "[da completare]")),
-        esc(indirizzo), esc(citta),
+        esc(cfg.get("ragione_sociale", nome)), esc(cfg.get("piva", "[da completare]")), esc(indirizzo), esc(citta))
+    v = cfg.get("valutazione")
+    valutazione = (
+        '<p class="rate">★ %s su Google · %s recensioni</p>' % (str(v["voto"]).replace(".", ","), v["recensioni"])
+        if v else ""
     )
+    banner = (
+        '<div class="bozza">Bozza non ufficiale preparata per %s: testi, menu, orari e prezzi sono esempi da verificare con il locale.</div>'
+        % esc(nome) if bozza else ""
+    )
+    dati = json.dumps({"@context": "https://schema.org", "@type": "LocalBusiness", "name": nome,
+                       "telephone": numero, "address": "%s, %s" % (indirizzo, citta)}, ensure_ascii=False)
     sostituzioni = {
         "{{TITOLO}}": esc("%s – %s" % (nome, cfg.get("slogan", ""))),
         "{{DESCRIZIONE_META}}": esc(cfg.get("descrizione", "")),
+        "{{ROBOTS}}": '<meta name="robots" content="noindex">' if bozza else "",
+        "{{JSONLD}}": "" if bozza else '<script type="application/ld+json">%s</script>' % dati.replace("<", "\\u003c"),
+        "{{BANNER}}": banner,
+        "{{VALUTAZIONE}}": valutazione,
         "{{COLORI}}": css_colori(cfg, cartella),
         "{{LOGO_HEADER}}": logo_header,
         "{{NAV}}": "".join(nav),
@@ -236,12 +234,22 @@ def main():
         "{{SOCIAL}}": social_html(cfg.get("social", {})),
         "{{LEGALE}}": legale,
     }
-    modello = (RADICE / "templates" / "premium.html").read_text(encoding="utf-8")
+    pagina = (RADICE / "templates" / "premium.html").read_text(encoding="utf-8")
     for segnaposto, valore in sostituzioni.items():
-        modello = modello.replace(segnaposto, valore)
-    (uscita / "index.html").write_text(modello, encoding="utf-8")
+        pagina = pagina.replace(segnaposto, valore)
+    if "{{" in pagina:
+        raise ValueError("Segnaposto non sostituito nella pagina di " + nome)
+    (uscita / "index.html").write_text(pagina, encoding="utf-8")
     (uscita / ".nojekyll").write_text("", encoding="utf-8")
-    print("Sito creato in docs/%s/" % nome_cartella)
+
+
+def main():
+    if len(sys.argv) < 2 or not re.fullmatch(r"[a-z0-9-]+", sys.argv[1]):
+        sys.exit("Scrivi il nome della cartella del cliente (solo lettere minuscole, numeri e trattini).")
+    cartella = RADICE / "clienti" / sys.argv[1]
+    cfg = json.loads((cartella / "cliente.json").read_text(encoding="utf-8"))
+    costruisci(cfg, cartella, RADICE / "docs" / sys.argv[1])
+    print("Sito creato in docs/%s/" % sys.argv[1])
 
 
 if __name__ == "__main__":
