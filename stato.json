@@ -98,6 +98,33 @@
       "nome": "Pizza E Musica",
       "data": "2026-12-02",
       "variante": "A"
+    },
+    "delicatessen-4c03": {
+      "nome": "Delicatessen",
+      "data": "2026-12-02",
+      "esito": "ha_sito",
+      "sito": "https://delicatessen.order.app.hd.digital/menus"
+    },
+    "umbro-969f": {
+      "nome": "Umbrò",
+      "data": "2026-12-02",
+      "esito": "ha_sito",
+      "sito": "https://www.umbrò.it/"
+    },
+    "daje-7eff": {
+      "nome": "DAJE",
+      "data": "2026-12-02",
+      "variante": "B"
+    },
+    "garibaldino-da7e": {
+      "nome": "Garibaldino",
+      "data": "2026-12-02",
+      "variante": "B"
+    },
+    "cafe-timbuktu-810d": {
+      "nome": "Café Timbuktu",
+      "data": "2026-12-02",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -114,5 +141,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 18
+  "crediti": 33
 }

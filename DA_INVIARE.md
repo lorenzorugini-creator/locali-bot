@@ -2,6 +2,65 @@
 
 ## 2026-12-02
 
+### DAJE (ristorante, messaggio B)
+
+- Telefono: +39 075 867 4275
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/daje-7eff/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=DAJE%20Perugia
+- Su Google: 4,6 stelle, 984 recensioni
+- Pagine social: https://it-it.facebook.com/DAJEE/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per DAJE, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/daje-7eff/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Garibaldino (ristorante, messaggio B)
+
+- Telefono: +39 320 698 3859
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/garibaldino-da7e/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Garibaldino%20Perugia
+- Su Google: 4,8 stelle, 185 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Garibaldino, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/garibaldino-da7e/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Café Timbuktu (ristorante, messaggio B)
+
+- Telefono: +39 3290703573
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/cafe-timbuktu-810d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Caf%C3%A9%20Timbuktu%20Perugia
+- Su Google: 4,8 stelle, 138 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Café Timbuktu, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/cafe-timbuktu-810d/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Delicatessen: https://delicatessen.order.app.hd.digital/menus
+- Umbrò: https://www.umbrò.it/
+
+## 2026-12-02
+
 ### Bar Village (bar, messaggio B)
 
 - Telefono: +39 327 9983955
