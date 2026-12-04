@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gingillo Lounge Cafè – Il tuo caffè, ogni giorno</title>
+<meta name="description" content="Colazione, pausa pranzo o aperitivo: passa a trovarci, ti aspettiamo.">
+<meta name="robots" content="noindex">
+
+<style>
+:root{
+  --brand:#5b3a29;
+  --brand-dark:#362218;
+  --on-brand:#ffffff;
+  --accent:#e0a96d;
+  --on-accent:#111111;
+  --paper:#fbfaf8;--ink:#16181a;--muted:#5b6168;--line:#e6e2dc;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.1}
+
+/* Barra in alto */
+header{position:fixed;inset:0 0 auto 0;z-index:50;padding:14px 0;transition:background .4s,box-shadow .4s,padding .4s;color:var(--on-brand)}
+header.solid{background:rgba(251,250,248,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);color:var(--ink);padding:8px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:Georgia,serif;font-weight:700;font-size:1.2rem}
+.brand img{height:40px;width:auto}
+nav a{margin-left:22px;text-decoration:none;font-size:.95rem;opacity:.9;position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav a:hover::after{transform:scaleX(1)}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--on-brand);background:linear-gradient(135deg,var(--brand),var(--brand-dark));overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.28;background:var(--accent);animation:float 14s ease-in-out infinite;transform:translateY(calc(var(--sy,0) * var(--k,.2)))}
+.blob.a{width:420px;height:420px;right:-120px;top:8%;--k:.25}
+.blob.b{width:260px;height:260px;left:-80px;bottom:6%;--k:-.15;animation-delay:-6s;opacity:.18}
+@keyframes float{0%,100%{margin-top:0}50%{margin-top:-28px}}
+.hero .wrap{position:relative;padding-top:90px;padding-bottom:70px}
+.hero h1{font-size:clamp(2.6rem,8vw,5.4rem);margin-bottom:18px;animation:rise 1s var(--ease) both}
+.slogan{font-size:clamp(1.15rem,3vw,1.6rem);max-width:24ch;font-family:Georgia,serif}
+.slogan span{display:inline-block;opacity:0;transform:translateY(22px);animation:rise .8s var(--ease) forwards;animation-delay:calc(.35s + var(--i) * .09s)}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.intro{margin-top:22px;max-width:46ch;opacity:.92;animation:rise 1s .8s var(--ease) both}
+.btns{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;animation:rise 1s 1s var(--ease) both}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .35s var(--ease),box-shadow .35s}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{border:2px solid currentColor}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.22)}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:rgba(255,255,255,.28);transform:skewX(-20deg);transition:left .7s var(--ease)}
+.btn:hover::after{left:130%}
+.scroll{position:absolute;left:50%;bottom:22px;width:2px;height:46px;background:currentColor;opacity:.5;transform-origin:top;animation:line 2s var(--ease) infinite}
+@keyframes line{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+section{padding:96px 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:14px}
+.kicker{color:var(--brand);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+.sub{color:var(--muted);max-width:56ch;margin-bottom:44px}
+
+/* Comparsa allo scroll */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* Servizi */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 26px;transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.card:hover{transform:translateY(-8px);box-shadow:0 24px 44px rgba(20,24,26,.12);border-color:var(--accent)}
+.card .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:var(--on-brand);font-weight:700;margin-bottom:16px;transition:transform .45s var(--ease)}
+.card:hover .n{transform:rotate(-12deg) scale(1.1)}
+.card h3{font-size:1.35rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.97rem}
+
+/* Galleria */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gallery figure{overflow:hidden;border-radius:18px;aspect-ratio:4/5;background:var(--line)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gallery figure:hover img{transform:scale(1.08)}
+
+/* Recensioni */
+.quotes{background:var(--brand);color:var(--on-brand)}
+.quotes .kicker{color:var(--on-brand);opacity:.8}
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.q blockquote{border-left:4px solid var(--accent);padding-left:20px;font-family:Georgia,serif;font-size:1.2rem}
+.q cite{display:block;margin-top:10px;font-size:.9rem;font-style:normal;opacity:.85}
+
+/* Orari e contatti */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:44px}
+.table div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.table span:last-child{color:var(--muted)}
+.contact p{margin-bottom:8px}
+.link{color:var(--brand);font-weight:700}
+
+footer{background:var(--ink);color:#cfd3d6;padding:34px 0;font-size:.9rem}
+footer p{margin-bottom:6px}
+footer strong{color:#fff}
+
+@media (max-width:720px){nav{display:none}section{padding:72px 0}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal,.slogan span{opacity:1;transform:none}
+}
+.rate{margin-top:14px;font-weight:700;animation:rise 1s .9s var(--ease) both}
+.bozza{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff3c4;color:#3a2c00;text-align:center;padding:8px 12px;font-size:.88rem;font-weight:600}
+</style>
+<noscript><style>.reveal,.slogan span{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#principale">Vai al contenuto</a>
+<div class="bozza">Bozza non ufficiale preparata per Gingillo Lounge Cafè: testi, menu, orari e prezzi sono esempi da verificare con il locale.</div>
+
+<header id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Gingillo Lounge Cafè</a>
+    <nav><a href="#servizi">Servizi</a><a href="#contatti">Contatti</a></nav>
+  </div>
+</header>
+
+<main id="principale">
+<div class="hero">
+  <div class="blob a" aria-hidden="true"></div>
+  <div class="blob b" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Gingillo Lounge Cafè</h1>
+    <p class="slogan"><span style="--i:0">Il</span> <span style="--i:1">tuo</span> <span style="--i:2">caffè,</span> <span style="--i:3">ogni</span> <span style="--i:4">giorno</span></p>
+    <p class="intro">Colazione, pausa pranzo o aperitivo: passa a trovarci, ti aspettiamo.</p>
+    <p class="rate">★ 4,2 su Google · 744 recensioni</p>
+    <div class="btns">
+      <a class="btn primary" href="tel:+3907541442">Chiamaci</a>
+      <a class="btn ghost" href="#servizi">Scopri di più</a>
+    </div>
+  </div>
+  <div class="scroll" aria-hidden="true"></div>
+</div>
+
+<section id="servizi">
+  <div class="wrap">
+    <div class="kicker reveal">Cosa facciamo</div>
+    <h2 class="reveal" style="--d:.08s">I nostri servizi</h2>
+    <div class="cards" style="margin-top:36px"><div class="card reveal" style="--d:0.00s"><div class="n">1</div><h3>Colazioni</h3><p>Cornetti e caffè appena fatto.</p></div>
+<div class="card reveal" style="--d:0.08s"><div class="n">2</div><h3>Pausa pranzo</h3><p>Panini e piatti veloci.</p></div>
+<div class="card reveal" style="--d:0.16s"><div class="n">3</div><h3>Aperitivi</h3><p>Drink e stuzzichini.</p></div>
+<div class="card reveal" style="--d:0.24s"><div class="n">4</div><h3>Dolci</h3><p>Torte e dolci del giorno.</p></div></div>
+  </div>
+</section>
+
+
+
+
+<section id="contatti">
+  <div class="wrap two">
+    <div>
+      <div class="kicker reveal">Quando trovarci</div>
+      <h2 class="reveal" style="--d:.08s">Orari</h2>
+      <div class="table reveal" style="--d:.16s;margin-top:20px"><div><span>Lunedì</span><span>da confermare</span></div>
+<div><span>Martedì</span><span>da confermare</span></div>
+<div><span>Mercoledì</span><span>da confermare</span></div>
+<div><span>Giovedì</span><span>da confermare</span></div>
+<div><span>Venerdì</span><span>da confermare</span></div>
+<div><span>Sabato</span><span>da confermare</span></div>
+<div><span>Domenica</span><span>da confermare</span></div></div>
+    </div>
+    <div class="contact">
+      <div class="kicker reveal">Dove siamo</div>
+      <h2 class="reveal" style="--d:.08s">Contatti</h2>
+      <div class="reveal" style="--d:.16s;margin-top:20px">
+        <p>Str. Perugia - S. Marco<br>Perugia (PG)</p>
+        <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Gingillo%20Lounge%20Caf%C3%A8%20Str.%20Perugia%20-%20S.%20Marco%20Perugia%20%28PG%29">Apri su Google Maps</a></p>
+        <p style="margin-top:16px"><a class="link" href="tel:+3907541442">+39 075 41442</a></p>
+        <p><a class="link" href="https://www.facebook.com/gingillo.loungecafe/">Facebook</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Dati aziendali</strong><br>[da completare] · P.IVA [da completare]<br>Sede: Str. Perugia - S. Marco, Perugia (PG)</p>
+    <p>Questo sito non raccoglie dati personali e non utilizza cookie.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.getElementById('top');
+  var root=document.documentElement;
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY||0;
+    h.classList.toggle('solid',y>40);
+    root.style.setProperty('--sy',y+'px');
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){
+    if(!ticking){ticking=true;requestAnimationFrame(onScroll);}
+  },{passive:true});
+  onScroll();
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(list){
+    list.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});
+  },{threshold:.15});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>

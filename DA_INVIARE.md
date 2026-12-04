@@ -1,5 +1,64 @@
 # Messaggi da inviare
 
+## 2026-12-04
+
+### Gingillo Lounge Cafè (bar, messaggio B)
+
+- Telefono: +39 075 41442
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/gingillo-lounge-cafe-a4f7/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Gingillo%20Lounge%20Caf%C3%A8%20Perugia
+- Su Google: 4,2 stelle, 744 recensioni
+- Pagine social: https://www.facebook.com/gingillo.loungecafe/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Gingillo Lounge Cafè, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/gingillo-lounge-cafe-a4f7/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### La fame - vineria e cucina (ristorante, messaggio A)
+
+- Telefono: +39 075 372 5093
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-fame-vineria-e-cucina-8829/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20fame%20-%20vineria%20e%20cucina%20Perugia
+- Su Google: 4,3 stelle, 392 recensioni
+- Pagine social: https://it-it.facebook.com/La-Fame-vineria-e-cucina-1434722173475239/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,3 stelle su Google con 392 recensioni: complimenti! Ho notato che La fame - vineria e cucina non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-fame-vineria-e-cucina-8829/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Un Diavolo Per Capello di Ilenia Costantini (parrucchiere, messaggio A)
+
+- Telefono: +393498442706
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/un-diavolo-per-capello-di-ilenia-costant-5aaa/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Un%20Diavolo%20Per%20Capello%20di%20Ilenia%20Costantini%20Perugia
+- Su Google: 4,8 stelle, 74 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,8 stelle su Google con 74 recensioni: complimenti! Ho notato che Un Diavolo Per Capello di Ilenia Costantini non ha ancora un sito suo, dove mostrare servizi, orari e prezzi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/un-diavolo-per-capello-di-ilenia-costant-5aaa/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Osteria del ghiottone: https://www.osteriadelghiottone.it/
+
 ## 2026-12-02
 
 ### DAJE (ristorante, messaggio B)

@@ -125,6 +125,27 @@
       "nome": "Café Timbuktu",
       "data": "2026-12-02",
       "variante": "B"
+    },
+    "osteria-del-ghiottone-ff69": {
+      "nome": "Osteria del ghiottone",
+      "data": "2026-12-04",
+      "esito": "ha_sito",
+      "sito": "https://www.osteriadelghiottone.it/"
+    },
+    "gingillo-lounge-cafe-a4f7": {
+      "nome": "Gingillo Lounge Cafè",
+      "data": "2026-12-04",
+      "variante": "B"
+    },
+    "la-fame-vineria-e-cucina-8829": {
+      "nome": "La fame - vineria e cucina",
+      "data": "2026-12-04",
+      "variante": "A"
+    },
+    "un-diavolo-per-capello-di-ilenia-costant-5aaa": {
+      "nome": "Un Diavolo Per Capello di Ilenia Costantini",
+      "data": "2026-12-04",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -133,13 +154,20 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {
-    "un-diavolo-per-capello-di-ilenia-costant-5aaa": {
+    "coffee-and-cigarette-433f": {
+      "social": [],
+      "voto": 4.4,
+      "recensioni": 131,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
+    },
+    "sb-parrucchiera-di-silvia-bisello-9979": {
       "social": [],
       "voto": 4.8,
-      "recensioni": 74,
+      "recensioni": 16,
       "fonte": "Google Maps",
       "stato": "nessuno"
     }
   },
-  "crediti": 33
+  "crediti": 48
 }
