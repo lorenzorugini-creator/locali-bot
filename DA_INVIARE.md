@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-05
+
+### Osteria Fiorucci (ristorante, messaggio A)
+
+- Telefono: +39 075 573 5273
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/osteria-fiorucci-c5c2/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Osteria%20Fiorucci%20Perugia
+- Su Google: 4,2 stelle, 180 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,2 stelle su Google con 180 recensioni: complimenti! Ho notato che Osteria Fiorucci non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/osteria-fiorucci-c5c2/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Coffee and Cigarette (bar, messaggio B)
+
+- Telefono: +39 075 465 9878
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/coffee-and-cigarette-433f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Coffee%20and%20Cigarette%20Perugia
+- Su Google: 4,4 stelle, 131 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Coffee and Cigarette, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/coffee-and-cigarette-433f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Sb Parrucchiera di Silvia Bisello (parrucchiere, messaggio A)
+
+- Telefono: +39 075 46667
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/sb-parrucchiera-di-silvia-bisello-9979/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Sb%20Parrucchiera%20di%20Silvia%20Bisello%20Perugia
+- Su Google: 4,8 stelle, 16 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Sb Parrucchiera di Silvia Bisello non ha ancora un sito suo, dove mostrare servizi, orari e prezzi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/sb-parrucchiera-di-silvia-bisello-9979/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Pelletterie: http://www.myadj.it/
+- Ristorante del tennis: http://www.gastrourbanapg.com/
+
 ## 2026-12-04
 
 ### Gingillo Lounge Cafè (bar, messaggio B)

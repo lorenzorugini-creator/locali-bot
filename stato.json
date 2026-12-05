@@ -146,6 +146,33 @@
       "nome": "Un Diavolo Per Capello di Ilenia Costantini",
       "data": "2026-12-04",
       "variante": "A"
+    },
+    "pelletterie-f037": {
+      "nome": "Pelletterie",
+      "data": "2026-12-05",
+      "esito": "ha_sito",
+      "sito": "http://www.myadj.it/"
+    },
+    "ristorante-del-tennis-8c22": {
+      "nome": "Ristorante del tennis",
+      "data": "2026-12-05",
+      "esito": "ha_sito",
+      "sito": "http://www.gastrourbanapg.com/"
+    },
+    "osteria-fiorucci-c5c2": {
+      "nome": "Osteria Fiorucci",
+      "data": "2026-12-05",
+      "variante": "A"
+    },
+    "coffee-and-cigarette-433f": {
+      "nome": "Coffee and Cigarette",
+      "data": "2026-12-05",
+      "variante": "B"
+    },
+    "sb-parrucchiera-di-silvia-bisello-9979": {
+      "nome": "Sb Parrucchiera di Silvia Bisello",
+      "data": "2026-12-05",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -154,20 +181,13 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {
-    "coffee-and-cigarette-433f": {
+    "il-caffe-dell-universita-0154": {
       "social": [],
-      "voto": 4.4,
-      "recensioni": 131,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    },
-    "sb-parrucchiera-di-silvia-bisello-9979": {
-      "social": [],
-      "voto": 4.8,
-      "recensioni": 16,
+      "voto": null,
+      "recensioni": null,
       "fonte": "Google Maps",
       "stato": "nessuno"
     }
   },
-  "crediti": 48
+  "crediti": 60
 }
