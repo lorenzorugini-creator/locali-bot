@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-06
+
+### Antica Latteria (bar, messaggio B)
+
+- Telefono: +39 075 572 4124
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/antica-latteria-4c1d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Antica%20Latteria%20Perugia
+- Su Google: 4,5 stelle, 613 recensioni
+- Pagine social: https://instagram.com/anticalatteriaperugia?igshid=YmMyMTA2M2Y=
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Antica Latteria, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/antica-latteria-4c1d/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Storie Perugine (ristorante, messaggio A)
+
+- Telefono: +39 075 372 1059
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/storie-perugine-7850/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Storie%20Perugine%20Perugia
+- Su Google: 4,1 stelle, 1000 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,1 stelle su Google con 1000 recensioni: complimenti! Ho notato che Storie Perugine non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/storie-perugine-7850/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Enone (ristorante, messaggio B)
+
+- Telefono: +39 075 572 1950
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/enone-5dbe/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Enone%20Perugia
+- Su Google: 4,5 stelle, 312 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Enone, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/enone-5dbe/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Caffé Baglioni: https://goo.gl/DrQidm
+
 ## 2026-12-05
 
 ### Osteria Fiorucci (ristorante, messaggio A)

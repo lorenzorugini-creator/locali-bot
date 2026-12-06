@@ -173,6 +173,27 @@
       "nome": "Sb Parrucchiera di Silvia Bisello",
       "data": "2026-12-05",
       "variante": "A"
+    },
+    "caffe-baglioni-2a7d": {
+      "nome": "Caffé Baglioni",
+      "data": "2026-12-06",
+      "esito": "ha_sito",
+      "sito": "https://goo.gl/DrQidm"
+    },
+    "antica-latteria-4c1d": {
+      "nome": "Antica Latteria",
+      "data": "2026-12-06",
+      "variante": "B"
+    },
+    "storie-perugine-7850": {
+      "nome": "Storie Perugine",
+      "data": "2026-12-06",
+      "variante": "A"
+    },
+    "enone-5dbe": {
+      "nome": "Enone",
+      "data": "2026-12-06",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -187,7 +208,14 @@
       "recensioni": null,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "barrafra-e1c8": {
+      "social": [],
+      "voto": null,
+      "recensioni": null,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
     }
   },
-  "crediti": 60
+  "crediti": 75
 }
