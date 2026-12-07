@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-07
+
+### La Sera (ristorante, messaggio B)
+
+- Telefono: +390755454490
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-sera-4e98/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20Sera%20Perugia
+- Su Google: 4,1 stelle, 1000 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per La Sera, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-sera-4e98/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizzeria Pietrino (pizzeria, messaggio B)
+
+- Telefono: +39 075 9662925
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-pietrino-c5a7/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzeria%20Pietrino%20Perugia
+- Su Google: 4,6 stelle, 547 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Pizzeria Pietrino, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-pietrino-c5a7/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Filosofi (bar, messaggio A)
+
+- Telefono: +39 075 33729
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-filosofi-20cb/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Filosofi%20Perugia
+- Su Google: 4,5 stelle, 91 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,5 stelle su Google con 91 recensioni: complimenti! Ho notato che Bar Filosofi non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-filosofi-20cb/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Impasto: https://www.maioeco.com/
+
 ## 2026-12-06
 
 ### Antica Latteria (bar, messaggio B)

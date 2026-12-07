@@ -194,6 +194,27 @@
       "nome": "Enone",
       "data": "2026-12-06",
       "variante": "B"
+    },
+    "impasto-b594": {
+      "nome": "Impasto",
+      "data": "2026-12-07",
+      "esito": "ha_sito",
+      "sito": "https://www.maioeco.com/"
+    },
+    "la-sera-4e98": {
+      "nome": "La Sera",
+      "data": "2026-12-07",
+      "variante": "B"
+    },
+    "pizzeria-pietrino-c5a7": {
+      "nome": "Pizzeria Pietrino",
+      "data": "2026-12-07",
+      "variante": "B"
+    },
+    "bar-filosofi-20cb": {
+      "nome": "Bar Filosofi",
+      "data": "2026-12-07",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -217,5 +238,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 75
+  "crediti": 87
 }
