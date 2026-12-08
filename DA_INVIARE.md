@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-08
+
+### Ami Sara (bar, messaggio B)
+
+- Telefono: +39 075 3750584
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/ami-sara-2f43/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Ami%20Sara%20Perugia
+- Su Google: 4,9 stelle, 10 recensioni
+- Pagine social: https://www.google.com/goto?url=CAESUgHEIkXX0TCzBhwhOmxND48y16V-Y9z-0RyZmpyy3Nt2sA_BuF0aUdFFlT1pGshhpAnFq2agQwvsJYCkZ9_oedN1V0YHY4ai5TB9haVo7-T5uCU
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Ami Sara, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/ami-sara-2f43/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizzeria Piadidea (pizzeria, messaggio B)
+
+- Telefono: +39 075 46738
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-piadidea-9c7f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzeria%20Piadidea%20Perugia
+- Su Google: 4,2 stelle, 234 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Pizzeria Piadidea, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-piadidea-9c7f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizza Magic (pizzeria, messaggio A)
+
+- Telefono: +39 075 572 5120
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizza-magic-5294/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizza%20Magic%20Perugia
+- Su Google: 4,5 stelle, 159 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,5 stelle su Google con 159 recensioni: complimenti! Ho notato che Pizza Magic non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizza-magic-5294/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Locanda del Bartoccio: http://locandadelbartoccio.com/
+
 ## 2026-12-07
 
 ### La Sera (ristorante, messaggio B)

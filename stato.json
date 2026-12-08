@@ -215,6 +215,27 @@
       "nome": "Bar Filosofi",
       "data": "2026-12-07",
       "variante": "A"
+    },
+    "locanda-del-bartoccio-f03f": {
+      "nome": "Locanda del Bartoccio",
+      "data": "2026-12-08",
+      "esito": "ha_sito",
+      "sito": "http://locandadelbartoccio.com/"
+    },
+    "ami-sara-2f43": {
+      "nome": "Ami Sara",
+      "data": "2026-12-08",
+      "variante": "B"
+    },
+    "pizzeria-piadidea-9c7f": {
+      "nome": "Pizzeria Piadidea",
+      "data": "2026-12-08",
+      "variante": "B"
+    },
+    "pizza-magic-5294": {
+      "nome": "Pizza Magic",
+      "data": "2026-12-08",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -238,5 +259,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 87
+  "crediti": 99
 }
