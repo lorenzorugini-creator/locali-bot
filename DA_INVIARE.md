@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-09
+
+### Bar GimKèBulo (bar, messaggio A)
+
+- Telefono: +39 0755918169
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-gimkebulo-1447/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20GimK%C3%A8Bulo%20Perugia
+- Su Google: 4,4 stelle, 610 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,4 stelle su Google con 610 recensioni: complimenti! Ho notato che Bar GimKèBulo non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-gimkebulo-1447/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Barbiere Coletti Renzo (parrucchiere, messaggio A)
+
+- Telefono: +39 0755724933
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/barbiere-coletti-renzo-d244/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Barbiere%20Coletti%20Renzo%20Perugia
+- Su Google: 4,8 stelle, 34 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,8 stelle su Google con 34 recensioni: complimenti! Ho notato che Barbiere Coletti Renzo non ha ancora un sito suo, dove mostrare servizi, orari e prezzi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/barbiere-coletti-renzo-d244/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Caffè Morlacchi (bar, messaggio A)
+
+- Telefono: +39 0758501130
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/caffe-morlacchi-fb2d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Caff%C3%A8%20Morlacchi%20Perugia
+- Su Google: 3,7 stelle, 290 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Caffè Morlacchi non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/caffe-morlacchi-fb2d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Locanda del Morlacchi: http://locandadelbartoccio.com/
+
 ## 2026-12-08
 
 ### Ami Sara (bar, messaggio B)

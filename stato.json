@@ -236,6 +236,27 @@
       "nome": "Pizza Magic",
       "data": "2026-12-08",
       "variante": "A"
+    },
+    "locanda-del-morlacchi-c1c1": {
+      "nome": "Locanda del Morlacchi",
+      "data": "2026-12-09",
+      "esito": "ha_sito",
+      "sito": "http://locandadelbartoccio.com/"
+    },
+    "bar-gimkebulo-1447": {
+      "nome": "Bar GimKèBulo",
+      "data": "2026-12-09",
+      "variante": "A"
+    },
+    "barbiere-coletti-renzo-d244": {
+      "nome": "Barbiere Coletti Renzo",
+      "data": "2026-12-09",
+      "variante": "A"
+    },
+    "caffe-morlacchi-fb2d": {
+      "nome": "Caffè Morlacchi",
+      "data": "2026-12-09",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -259,5 +280,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 99
+  "crediti": 111
 }
