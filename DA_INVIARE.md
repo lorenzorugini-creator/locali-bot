@@ -1,5 +1,59 @@
 # Messaggi da inviare
 
+## 2026-12-10
+
+### L'Attaccabrighe (ristorante, messaggio A)
+
+- Telefono: +39 075 372 7072
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/l-attaccabrighe-175e/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=L%27Attaccabrighe%20Perugia
+- Su Google: 4,8 stelle, 1000 recensioni
+- Pagine social: https://www.facebook.com/AttaccabrighePerugia/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,8 stelle su Google con 1000 recensioni: complimenti! Ho notato che L'Attaccabrighe non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/l-attaccabrighe-175e/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Pizzicheria Perugia (pizzeria, messaggio A)
+
+- Telefono: +39 075 43819
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzicheria-perugia-4a38/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzicheria%20Perugia%20Perugia
+- Su Google: 4,7 stelle, 164 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,7 stelle su Google con 164 recensioni: complimenti! Ho notato che Pizzicheria Perugia non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzicheria-perugia-4a38/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar Life (ristorante, messaggio B)
+
+- Telefono: +39 0755 736216
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-life-fa76/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Life%20Perugia
+- Su Google: 4,6 stelle, 26 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Life, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-life-fa76/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
 ## 2026-12-09
 
 ### Bar GimKèBulo (bar, messaggio A)

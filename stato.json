@@ -257,6 +257,21 @@
       "nome": "Caffè Morlacchi",
       "data": "2026-12-09",
       "variante": "A"
+    },
+    "l-attaccabrighe-175e": {
+      "nome": "L'Attaccabrighe",
+      "data": "2026-12-10",
+      "variante": "A"
+    },
+    "pizzicheria-perugia-4a38": {
+      "nome": "Pizzicheria Perugia",
+      "data": "2026-12-10",
+      "variante": "A"
+    },
+    "bar-life-fa76": {
+      "nome": "Bar Life",
+      "data": "2026-12-10",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -278,7 +293,14 @@
       "recensioni": null,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "impastata-guasta-piazza-morlacchi-c93a": {
+      "social": [],
+      "voto": 4.3,
+      "recensioni": 16,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
     }
   },
-  "crediti": 111
+  "crediti": 123
 }
