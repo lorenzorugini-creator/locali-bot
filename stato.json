@@ -272,6 +272,21 @@
       "nome": "Bar Life",
       "data": "2026-12-10",
       "variante": "B"
+    },
+    "impastata-guasta-piazza-morlacchi-c93a": {
+      "nome": "Impastata Guasta Piazza Morlacchi",
+      "data": "2026-12-11",
+      "variante": "A"
+    },
+    "il-caffe-dell-universita-0154": {
+      "nome": "Il Caffè dell'Università",
+      "data": "2026-12-11",
+      "variante": "A"
+    },
+    "barrafra-e1c8": {
+      "nome": "Barrafra",
+      "data": "2026-12-11",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -279,28 +294,6 @@
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
   ],
-  "cache": {
-    "il-caffe-dell-universita-0154": {
-      "social": [],
-      "voto": null,
-      "recensioni": null,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    },
-    "barrafra-e1c8": {
-      "social": [],
-      "voto": null,
-      "recensioni": null,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    },
-    "impastata-guasta-piazza-morlacchi-c93a": {
-      "social": [],
-      "voto": 4.3,
-      "recensioni": 16,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    }
-  },
+  "cache": {},
   "crediti": 123
 }

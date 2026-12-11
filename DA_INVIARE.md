@@ -1,5 +1,56 @@
 # Messaggi da inviare
 
+## 2026-12-11
+
+### Impastata Guasta Piazza Morlacchi (ristorante, messaggio A)
+
+- Telefono: +39 0755095058
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/impastata-guasta-piazza-morlacchi-c93a/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Impastata%20Guasta%20Piazza%20Morlacchi%20Perugia
+- Su Google: 4,3 stelle, 16 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Impastata Guasta Piazza Morlacchi non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/impastata-guasta-piazza-morlacchi-c93a/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Il Caffè dell'Università (bar, messaggio A)
+
+- Telefono: +39 075 573 0832
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/il-caffe-dell-universita-0154/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Il%20Caff%C3%A8%20dell%27Universit%C3%A0%20Perugia
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Il Caffè dell'Università non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/il-caffe-dell-universita-0154/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Barrafra (bar, messaggio A)
+
+- Telefono: +39 0573 3146
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/barrafra-e1c8/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Barrafra%20Perugia
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Barrafra non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/barrafra-e1c8/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-12-10
 
 ### L'Attaccabrighe (ristorante, messaggio A)
