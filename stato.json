@@ -287,6 +287,40 @@
       "nome": "Barrafra",
       "data": "2026-12-11",
       "variante": "A"
+    },
+    "pepenero-97ae": {
+      "nome": "Pepenero",
+      "data": "2026-12-12",
+      "esito": "ha_sito",
+      "sito": "https://www.ristorantepepeneroperugia.com/"
+    },
+    "gnammeria-da-gio-19f1": {
+      "nome": "Gnammeria da Giò",
+      "data": "2026-12-12",
+      "esito": "ha_sito",
+      "sito": "https://www.gnammeria.com/"
+    },
+    "bar-tabacchi-corsini-ed86": {
+      "nome": "Bar Tabacchi Corsini",
+      "data": "2026-12-12",
+      "esito": "ha_sito",
+      "sito": "https://it.iqos.com/it?utm_source=google&utm_medium=GMBSitelink&utm_campaign=GMBSitelink_Perugia_PERUGIA-0092"
+    },
+    "doppio-malto-fe81": {
+      "nome": "Doppio Malto",
+      "data": "2026-12-12",
+      "esito": "ha_sito",
+      "sito": "https://www.doppiomalto.com/it/ristoranti/collestrada/"
+    },
+    "maramao-0e7d": {
+      "nome": "Maramao",
+      "data": "2026-12-12",
+      "variante": "A"
+    },
+    "stranger-s-corner-6289": {
+      "nome": "Stranger's Corner",
+      "data": "2026-12-12",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -295,5 +329,5 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {},
-  "crediti": 123
+  "crediti": 141
 }

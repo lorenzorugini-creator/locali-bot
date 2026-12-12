@@ -1,5 +1,48 @@
 # Messaggi da inviare
 
+## 2026-12-12
+
+### Maramao (ristorante, messaggio A)
+
+- Telefono: +39 075 372 0740
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/maramao-0e7d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Maramao%20Perugia
+- Su Google: 4,6 stelle, 617 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,6 stelle su Google con 617 recensioni: complimenti! Ho notato che Maramao non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/maramao-0e7d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Stranger's Corner (negozio, messaggio B)
+
+- Telefono: +39 0755720977
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/stranger-s-corner-6289/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Stranger%27s%20Corner%20Perugia
+- Su Google: 4,9 stelle, 28 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Stranger's Corner, con prodotti, orari e contatti:
+
+https://lorenzorugini-creator.github.io/locali-bot/stranger-s-corner-6289/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Pepenero: https://www.ristorantepepeneroperugia.com/
+- Gnammeria da Giò: https://www.gnammeria.com/
+- Bar Tabacchi Corsini: https://it.iqos.com/it?utm_source=google&utm_medium=GMBSitelink&utm_campaign=GMBSitelink_Perugia_PERUGIA-0092
+- Doppio Malto: https://www.doppiomalto.com/it/ristoranti/collestrada/
+
 ## 2026-12-11
 
 ### Impastata Guasta Piazza Morlacchi (ristorante, messaggio A)
