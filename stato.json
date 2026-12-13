@@ -321,6 +321,33 @@
       "nome": "Stranger's Corner",
       "data": "2026-12-12",
       "variante": "B"
+    },
+    "locanda-dei-pazzi-00f9": {
+      "nome": "Locanda dei Pazzi",
+      "data": "2026-12-13",
+      "esito": "ha_sito",
+      "sito": "http://www.ristorantelocandadopazzi.it/"
+    },
+    "il-greco-21e2": {
+      "nome": "Il Greco",
+      "data": "2026-12-13",
+      "esito": "ha_sito",
+      "sito": "https://saporegreco.wixsite.com/sapore-greco"
+    },
+    "bar-da-pippo-3545": {
+      "nome": "Bar da Pippo",
+      "data": "2026-12-13",
+      "variante": "B"
+    },
+    "bar-fortebraccio-81c2": {
+      "nome": "Bar Fortebraccio",
+      "data": "2026-12-13",
+      "variante": "A"
+    },
+    "tokyo-6241": {
+      "nome": "Tokyo",
+      "data": "2026-12-13",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -328,6 +355,16 @@
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
   ],
-  "cache": {},
-  "crediti": 141
+  "cache": {
+    "enibar-161b": {
+      "social": [
+        "https://www.instagram.com/cafeteria.enib/"
+      ],
+      "voto": null,
+      "recensioni": null,
+      "fonte": "ricerca Google",
+      "stato": "nessuno"
+    }
+  },
+  "crediti": 160
 }

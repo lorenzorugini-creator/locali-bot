@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-13
+
+### Bar da Pippo (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-da-pippo-3545/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20da%20Pippo%20Perugia
+- Su Google: 4,4 stelle, 737 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar da Pippo, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-da-pippo-3545/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Fortebraccio (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-fortebraccio-81c2/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Fortebraccio%20Perugia
+- Su Google: 4,4 stelle, 427 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,4 stelle su Google con 427 recensioni: complimenti! Ho notato che Bar Fortebraccio non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-fortebraccio-81c2/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Tokyo (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/tokyo-6241/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Tokyo%20Perugia
+- Su Google: 3,9 stelle, 314 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Tokyo, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/tokyo-6241/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Locanda dei Pazzi: http://www.ristorantelocandadopazzi.it/
+- Il Greco: https://saporegreco.wixsite.com/sapore-greco
+
 ## 2026-12-12
 
 ### Maramao (ristorante, messaggio A)
