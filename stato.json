@@ -348,6 +348,33 @@
       "nome": "Tokyo",
       "data": "2026-12-13",
       "variante": "B"
+    },
+    "pizza-express-2151": {
+      "nome": "Pizza Express",
+      "data": "2026-12-14",
+      "esito": "ha_sito",
+      "sito": "https://www.pizzeriaexpresspg.it/"
+    },
+    "royal-e227": {
+      "nome": "Royal",
+      "data": "2026-12-14",
+      "esito": "ha_sito",
+      "sito": "http://royaldomusperugia.com/"
+    },
+    "loop-cafe-9fc7": {
+      "nome": "Loop Café",
+      "data": "2026-12-14",
+      "variante": "A"
+    },
+    "bar-a-l-a-2780": {
+      "nome": "Bar A.L.A.",
+      "data": "2026-12-14",
+      "variante": "A"
+    },
+    "enibar-161b": {
+      "nome": "EniBar",
+      "data": "2026-12-14",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -356,9 +383,10 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {
-    "enibar-161b": {
+    "orto-del-frate-851e": {
       "social": [
-        "https://www.instagram.com/cafeteria.enib/"
+        "https://www.facebook.com/p/LOrto-dei-Frati-e-delle-Monache-100057419740487/",
+        "https://www.instagram.com/ortodeifratiedelle/"
       ],
       "voto": null,
       "recensioni": null,
@@ -366,5 +394,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 160
+  "crediti": 176
 }
