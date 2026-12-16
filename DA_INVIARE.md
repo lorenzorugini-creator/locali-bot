@@ -2,6 +2,65 @@
 
 ## 2026-12-16
 
+### Pizzeria "Il Circoletto del Laghetto" (pizzeria, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-il-circoletto-del-laghetto-232f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzeria%20%22Il%20Circoletto%20del%20Laghetto%22%20Perugia
+- Su Google: 4,2 stelle, 756 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,2 stelle su Google con 756 recensioni: complimenti! Ho notato che Pizzeria "Il Circoletto del Laghetto" non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-il-circoletto-del-laghetto-232f/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Manzoni Pizzeria Taperia (pizzeria, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/manzoni-pizzeria-taperia-2f2d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Manzoni%20Pizzeria%20Taperia%20Perugia
+- Su Google: 4,4 stelle, 306 recensioni
+- Pagine social: https://www.facebook.com/pizzeriamanzonipsg/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,4 stelle su Google con 306 recensioni: complimenti! Ho notato che Manzoni Pizzeria Taperia non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/manzoni-pizzeria-taperia-2f2d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Trattoria delle Volte (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/trattoria-delle-volte-6f30/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Trattoria%20delle%20Volte%20Perugia
+- Su Google: 4,1 stelle, 422 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Trattoria delle Volte, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/trattoria-delle-volte-6f30/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Uno+Uno: https://www.unoinpiu.org/
+- Mater Gratiae: http://www.hotelmatergratiae.com/
+
+## 2026-12-16
+
 ### Punto di Vista (pub, messaggio B)
 
 - Telefono: non indicato

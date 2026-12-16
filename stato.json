@@ -402,6 +402,33 @@
       "nome": "Bar Loris",
       "data": "2026-12-16",
       "variante": "B"
+    },
+    "uno-uno-acef": {
+      "nome": "Uno+Uno",
+      "data": "2026-12-16",
+      "esito": "ha_sito",
+      "sito": "https://www.unoinpiu.org/"
+    },
+    "mater-gratiae-ce6a": {
+      "nome": "Mater Gratiae",
+      "data": "2026-12-16",
+      "esito": "ha_sito",
+      "sito": "http://www.hotelmatergratiae.com/"
+    },
+    "pizzeria-il-circoletto-del-laghetto-232f": {
+      "nome": "Pizzeria \"Il Circoletto del Laghetto\"",
+      "data": "2026-12-16",
+      "variante": "A"
+    },
+    "manzoni-pizzeria-taperia-2f2d": {
+      "nome": "Manzoni Pizzeria Taperia",
+      "data": "2026-12-16",
+      "variante": "A"
+    },
+    "trattoria-delle-volte-6f30": {
+      "nome": "Trattoria delle Volte",
+      "data": "2026-12-16",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -421,5 +448,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 191
+  "crediti": 207
 }
