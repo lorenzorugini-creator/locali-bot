@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-16
+
+### Punto di Vista (pub, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/punto-di-vista-b8b4/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Punto%20di%20Vista%20Perugia
+- Su Google: 4,6 stelle, 726 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Punto di Vista, con menu, serate ed eventi:
+
+https://lorenzorugini-creator.github.io/locali-bot/punto-di-vista-b8b4/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar dello studente (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-dello-studente-7aff/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20dello%20studente%20Perugia
+- Su Google: 4,6 stelle, 478 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar dello studente, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-dello-studente-7aff/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Loris (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-loris-35fc/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Loris%20Perugia
+- Su Google: 4,5 stelle, 111 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Loris, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-loris-35fc/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Costarelli: http://costarelli.com/
+- Valentina: http://www.sushivalentina.com/
+
 ## 2026-12-14
 
 ### Loop Café (bar, messaggio A)

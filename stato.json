@@ -375,6 +375,33 @@
       "nome": "EniBar",
       "data": "2026-12-14",
       "variante": "A"
+    },
+    "costarelli-0010": {
+      "nome": "Costarelli",
+      "data": "2026-12-16",
+      "esito": "ha_sito",
+      "sito": "http://costarelli.com/"
+    },
+    "valentina-e5c7": {
+      "nome": "Valentina",
+      "data": "2026-12-16",
+      "esito": "ha_sito",
+      "sito": "http://www.sushivalentina.com/"
+    },
+    "punto-di-vista-b8b4": {
+      "nome": "Punto di Vista",
+      "data": "2026-12-16",
+      "variante": "B"
+    },
+    "bar-dello-studente-7aff": {
+      "nome": "Bar dello studente",
+      "data": "2026-12-16",
+      "variante": "B"
+    },
+    "bar-loris-35fc": {
+      "nome": "Bar Loris",
+      "data": "2026-12-16",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -394,5 +421,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 176
+  "crediti": 191
 }
