@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-17
+
+### Caffé della Penna (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/caffe-della-penna-6e93/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Caff%C3%A9%20della%20Penna%20Perugia
+- Su Google: 4,3 stelle, 193 recensioni
+- Pagine social: https://caffedellapenna-menu.my.canva.site/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,3 stelle su Google con 193 recensioni: complimenti! Ho notato che Caffé della Penna non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/caffe-della-penna-6e93/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Pizzeria Del Borgo (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-del-borgo-c25f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Pizzeria%20Del%20Borgo%20Perugia
+- Su Google: 4,7 stelle, 328 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Pizzeria Del Borgo, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-del-borgo-c25f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Orto del Frate (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/orto-del-frate-851e/
+- Controllo sito: nessun sito trovato (fonte: ricerca Google). Verifica rapida: https://www.google.com/search?q=Orto%20del%20Frate%20Perugia
+- Pagine social: https://www.facebook.com/p/LOrto-dei-Frati-e-delle-Monache-100057419740487/, https://www.instagram.com/ortodeifratiedelle/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Orto del Frate, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/orto-del-frate-851e/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Pizzeria Capri: https://pizzeria-capri-perugia.eatbu.com/?lang=it
+
 ## 2026-12-16
 
 ### Pizzeria "Il Circoletto del Laghetto" (pizzeria, messaggio A)

@@ -429,6 +429,27 @@
       "nome": "Trattoria delle Volte",
       "data": "2026-12-16",
       "variante": "B"
+    },
+    "pizzeria-capri-1764": {
+      "nome": "Pizzeria Capri",
+      "data": "2026-12-17",
+      "esito": "ha_sito",
+      "sito": "https://pizzeria-capri-perugia.eatbu.com/?lang=it"
+    },
+    "caffe-della-penna-6e93": {
+      "nome": "Caffé della Penna",
+      "data": "2026-12-17",
+      "variante": "A"
+    },
+    "pizzeria-del-borgo-c25f": {
+      "nome": "Pizzeria Del Borgo",
+      "data": "2026-12-17",
+      "variante": "B"
+    },
+    "orto-del-frate-851e": {
+      "nome": "Orto del Frate",
+      "data": "2026-12-17",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -437,16 +458,20 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {
-    "orto-del-frate-851e": {
-      "social": [
-        "https://www.facebook.com/p/LOrto-dei-Frati-e-delle-Monache-100057419740487/",
-        "https://www.instagram.com/ortodeifratiedelle/"
-      ],
-      "voto": null,
-      "recensioni": null,
-      "fonte": "ricerca Google",
+    "bar-3-archetti-5f8b": {
+      "social": [],
+      "voto": 3.9,
+      "recensioni": 36,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
+    },
+    "ristorante-iris-9722": {
+      "social": [],
+      "voto": 3.6,
+      "recensioni": 284,
+      "fonte": "Google Maps",
       "stato": "nessuno"
     }
   },
-  "crediti": 207
+  "crediti": 222
 }
