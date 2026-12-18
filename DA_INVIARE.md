@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-18
+
+### Lago Ritmo (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/lago-ritmo-76ac/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Lago%20Ritmo%20Perugia
+- Su Google: 4 stelle, 777 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4 stelle su Google con 777 recensioni: complimenti! Ho notato che Lago Ritmo non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/lago-ritmo-76ac/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar Massiano (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-massiano-386a/
+- Controllo sito: nessun sito trovato (fonte: ricerca Google). Verifica rapida: https://www.google.com/search?q=Bar%20Massiano%20Perugia
+- Pagine social: https://www.facebook.com/BarRistoroLaCasaDelCiclista.Enonsolo/, https://www.facebook.com/IlChioscoDelpercorsoVerdePerugia/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Massiano, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-massiano-386a/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Ristorante Iris (ristorante, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/ristorante-iris-9722/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Ristorante%20Iris%20Perugia
+- Su Google: 3,6 stelle, 284 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Ristorante Iris non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/ristorante-iris-9722/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Menchetti: https://www.menchetti.it/
+- Giglio rist. piz.: https://ristorantegigliopizzeriabraceria.eatbu.com/
+
 ## 2026-12-17
 
 ### Caffé della Penna (bar, messaggio A)

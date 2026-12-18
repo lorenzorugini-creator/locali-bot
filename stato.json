@@ -450,6 +450,33 @@
       "nome": "Orto del Frate",
       "data": "2026-12-17",
       "variante": "B"
+    },
+    "menchetti-31bb": {
+      "nome": "Menchetti",
+      "data": "2026-12-18",
+      "esito": "ha_sito",
+      "sito": "https://www.menchetti.it/"
+    },
+    "giglio-rist-piz-c245": {
+      "nome": "Giglio rist. piz.",
+      "data": "2026-12-18",
+      "esito": "ha_sito",
+      "sito": "https://ristorantegigliopizzeriabraceria.eatbu.com/"
+    },
+    "lago-ritmo-76ac": {
+      "nome": "Lago Ritmo",
+      "data": "2026-12-18",
+      "variante": "A"
+    },
+    "bar-massiano-386a": {
+      "nome": "Bar Massiano",
+      "data": "2026-12-18",
+      "variante": "B"
+    },
+    "ristorante-iris-9722": {
+      "nome": "Ristorante Iris",
+      "data": "2026-12-18",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -464,14 +491,7 @@
       "recensioni": 36,
       "fonte": "Google Maps",
       "stato": "nessuno"
-    },
-    "ristorante-iris-9722": {
-      "social": [],
-      "voto": 3.6,
-      "recensioni": 284,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
     }
   },
-  "crediti": 222
+  "crediti": 235
 }
