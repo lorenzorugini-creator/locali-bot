@@ -477,6 +477,33 @@
       "nome": "Ristorante Iris",
       "data": "2026-12-18",
       "variante": "A"
+    },
+    "galaxy-pizza-4247": {
+      "nome": "Galaxy Pizza",
+      "data": "2026-12-19",
+      "esito": "ha_sito",
+      "sito": "http://www.galaxypizza.it/"
+    },
+    "ristorante-pizzeria-sualto-980a": {
+      "nome": "Ristorante Pizzeria Sualto",
+      "data": "2026-12-19",
+      "esito": "ha_sito",
+      "sito": "https://sualtoristorante.it/it/"
+    },
+    "bad-king-pub-pizz-a5cf": {
+      "nome": "Bad King pub pizz.",
+      "data": "2026-12-19",
+      "variante": "A"
+    },
+    "il-dollaro-pub-dff5": {
+      "nome": "Il Dollaro Pub",
+      "data": "2026-12-19",
+      "variante": "A"
+    },
+    "il-dollaro-rist-piz-pub-1b7d": {
+      "nome": "Il Dollaro rist. piz. pub",
+      "data": "2026-12-19",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -493,5 +520,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 235
+  "crediti": 250
 }

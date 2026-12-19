@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-19
+
+### Bad King pub pizz. (pub, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bad-king-pub-pizz-a5cf/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bad%20King%20pub%20pizz.%20Perugia
+- Su Google: 4,1 stelle, 853 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,1 stelle su Google con 853 recensioni: complimenti! Ho notato che Bad King pub pizz. non ha ancora un sito suo, dove mostrare menu, serate ed eventi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bad-king-pub-pizz-a5cf/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Il Dollaro Pub (pub, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/il-dollaro-pub-dff5/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Il%20Dollaro%20Pub%20Perugia
+- Su Google: 4,7 stelle, 272 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,7 stelle su Google con 272 recensioni: complimenti! Ho notato che Il Dollaro Pub non ha ancora un sito suo, dove mostrare menu, serate ed eventi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/il-dollaro-pub-dff5/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Il Dollaro rist. piz. pub (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/il-dollaro-rist-piz-pub-1b7d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Il%20Dollaro%20rist.%20piz.%20pub%20Perugia
+- Su Google: 4 stelle, 17 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Il Dollaro rist. piz. pub, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/il-dollaro-rist-piz-pub-1b7d/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Galaxy Pizza: http://www.galaxypizza.it/
+- Ristorante Pizzeria Sualto: https://sualtoristorante.it/it/
+
 ## 2026-12-18
 
 ### Lago Ritmo (bar, messaggio A)
