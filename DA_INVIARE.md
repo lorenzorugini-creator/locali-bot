@@ -1,5 +1,64 @@
 # Messaggi da inviare
 
+## 2026-12-20
+
+### Crudo (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/crudo-eec0/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Crudo%20Perugia
+- Su Google: 4,3 stelle, 355 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Crudo, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/crudo-eec0/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar 3 archetti (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-3-archetti-5f8b/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%203%20archetti%20Perugia
+- Su Google: 3,9 stelle, 36 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Bar 3 archetti non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-3-archetti-5f8b/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Joyce (pub, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/joyce-7d54/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Joyce%20Perugia
+- Su Google: 3 stelle, 2 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Joyce, con menu, serate ed eventi:
+
+https://lorenzorugini-creator.github.io/locali-bot/joyce-7d54/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Pizzeria La Romantica: http://www.laromanticapizzeria.it/
+- Poggio Del Sole: http://www.relaispoggiodelsole.it/
+- Hello Pizza: http://www.hello-pizza.it/
+
 ## 2026-12-19
 
 ### Bad King pub pizz. (pub, messaggio A)

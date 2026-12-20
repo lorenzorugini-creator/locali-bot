@@ -504,6 +504,39 @@
       "nome": "Il Dollaro rist. piz. pub",
       "data": "2026-12-19",
       "variante": "B"
+    },
+    "pizzeria-la-romantica-2e9f": {
+      "nome": "Pizzeria La Romantica",
+      "data": "2026-12-20",
+      "esito": "ha_sito",
+      "sito": "http://www.laromanticapizzeria.it/"
+    },
+    "poggio-del-sole-399f": {
+      "nome": "Poggio Del Sole",
+      "data": "2026-12-20",
+      "esito": "ha_sito",
+      "sito": "http://www.relaispoggiodelsole.it/"
+    },
+    "hello-pizza-9dab": {
+      "nome": "Hello Pizza",
+      "data": "2026-12-20",
+      "esito": "ha_sito",
+      "sito": "http://www.hello-pizza.it/"
+    },
+    "crudo-eec0": {
+      "nome": "Crudo",
+      "data": "2026-12-20",
+      "variante": "B"
+    },
+    "bar-3-archetti-5f8b": {
+      "nome": "Bar 3 archetti",
+      "data": "2026-12-20",
+      "variante": "A"
+    },
+    "joyce-7d54": {
+      "nome": "Joyce",
+      "data": "2026-12-20",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -511,14 +544,6 @@
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
   ],
-  "cache": {
-    "bar-3-archetti-5f8b": {
-      "social": [],
-      "voto": 3.9,
-      "recensioni": 36,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    }
-  },
-  "crediti": 250
+  "cache": {},
+  "crediti": 265
 }
