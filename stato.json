@@ -537,6 +537,33 @@
       "nome": "Joyce",
       "data": "2026-12-20",
       "variante": "B"
+    },
+    "ristorante-del-sole-83a7": {
+      "nome": "Ristorante del Sole",
+      "data": "2026-12-21",
+      "esito": "ha_sito",
+      "sito": "https://www.ristorantesole.com/?utm_source=google&utm_medium=google+my+business"
+    },
+    "la-locanda-dei-golosi-8630": {
+      "nome": "La Locanda dei Golosi",
+      "data": "2026-12-21",
+      "esito": "ha_sito",
+      "sito": "http://www.lalocandadeigolosi.it/"
+    },
+    "grande-shangai-2-e98e": {
+      "nome": "Grande Shangai 2",
+      "data": "2026-12-21",
+      "variante": "B"
+    },
+    "la-campagnola-f7b4": {
+      "nome": "La Campagnola",
+      "data": "2026-12-21",
+      "variante": "A"
+    },
+    "bio-bar-ee05": {
+      "nome": "Bio Bar",
+      "data": "2026-12-21",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -544,6 +571,14 @@
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
   ],
-  "cache": {},
-  "crediti": 265
+  "cache": {
+    "bar-fortuna-5879": {
+      "social": [],
+      "voto": 3.8,
+      "recensioni": 97,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
+    }
+  },
+  "crediti": 284
 }

@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-21
+
+### Grande Shangai 2 (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/grande-shangai-2-e98e/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Grande%20Shangai%202%20Perugia
+- Su Google: 4,4 stelle, 860 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Grande Shangai 2, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/grande-shangai-2-e98e/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### La Campagnola (ristorante, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-campagnola-f7b4/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20Campagnola%20Perugia
+- Su Google: 4,7 stelle, 331 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,7 stelle su Google con 331 recensioni: complimenti! Ho notato che La Campagnola non ha ancora un sito suo, dove mostrare menu, orari e come prenotare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-campagnola-f7b4/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bio Bar (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bio-bar-ee05/
+- Controllo sito: nessun sito trovato (fonte: ricerca Google). Verifica rapida: https://www.google.com/search?q=Bio%20Bar%20Perugia
+- Pagine social: https://www.facebook.com/Naturasi.Perugia.ViaPallotta/videos/bio-bistrot-naturas%C3%AC-perugia/539696153775840/, https://www.facebook.com/NoiBioPerugia/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bio Bar, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bio-bar-ee05/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Ristorante del Sole: https://www.ristorantesole.com/?utm_source=google&utm_medium=google+my+business
+- La Locanda dei Golosi: http://www.lalocandadeigolosi.it/
+
 ## 2026-12-20
 
 ### Crudo (ristorante, messaggio B)
