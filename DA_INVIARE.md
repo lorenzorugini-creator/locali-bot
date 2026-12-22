@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-22
+
+### Tabacchi Jazz rist. pizz. (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/tabacchi-jazz-rist-pizz-7ad2/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Tabacchi%20Jazz%20rist.%20pizz.%20Perugia
+- Su Google: 4,5 stelle, 401 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Tabacchi Jazz rist. pizz., con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/tabacchi-jazz-rist-pizz-7ad2/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Devil (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-devil-b949/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Devil%20Perugia
+- Su Google: 4,4 stelle, 148 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Devil, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-devil-b949/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Pannacci - Edicola (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-pannacci-edicola-24e9/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Pannacci%20-%20Edicola%20Perugia
+- Su Google: 4,4 stelle, 104 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,4 stelle su Google con 104 recensioni: complimenti! Ho notato che Bar Pannacci - Edicola non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-pannacci-edicola-24e9/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Non C'Era: https://nonceralalunanelpozzo.it/
+
 ## 2026-12-21
 
 ### Grande Shangai 2 (ristorante, messaggio B)

@@ -564,6 +564,27 @@
       "nome": "Bio Bar",
       "data": "2026-12-21",
       "variante": "B"
+    },
+    "non-c-era-2892": {
+      "nome": "Non C'Era",
+      "data": "2026-12-22",
+      "esito": "ha_sito",
+      "sito": "https://nonceralalunanelpozzo.it/"
+    },
+    "tabacchi-jazz-rist-pizz-7ad2": {
+      "nome": "Tabacchi Jazz rist. pizz.",
+      "data": "2026-12-22",
+      "variante": "B"
+    },
+    "bar-devil-b949": {
+      "nome": "Bar Devil",
+      "data": "2026-12-22",
+      "variante": "B"
+    },
+    "bar-pannacci-edicola-24e9": {
+      "nome": "Bar Pannacci - Edicola",
+      "data": "2026-12-22",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -578,7 +599,14 @@
       "recensioni": 97,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "la-lira-osteria-9649": {
+      "social": [],
+      "voto": 4.3,
+      "recensioni": 6,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
     }
   },
-  "crediti": 284
+  "crediti": 299
 }
