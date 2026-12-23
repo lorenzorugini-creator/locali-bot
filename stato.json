@@ -585,6 +585,33 @@
       "nome": "Bar Pannacci - Edicola",
       "data": "2026-12-22",
       "variante": "A"
+    },
+    "stellar-cafe-d0c3": {
+      "nome": "Stellar Café",
+      "data": "2026-12-23",
+      "esito": "ha_sito",
+      "sito": "http://www.stellaperugia.it/"
+    },
+    "bar-piscine-a10f": {
+      "nome": "Bar Piscine",
+      "data": "2026-12-23",
+      "esito": "ha_sito",
+      "sito": "https://www.azzurrapiscine.it/aquapark-tavernelle/"
+    },
+    "osteria-del-donca-ac1f": {
+      "nome": "Osteria del Donca",
+      "data": "2026-12-23",
+      "variante": "B"
+    },
+    "china-s-bar-6693": {
+      "nome": "China's Bar",
+      "data": "2026-12-23",
+      "variante": "B"
+    },
+    "la-lira-osteria-9649": {
+      "nome": "La Lira Osteria",
+      "data": "2026-12-23",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -599,14 +626,7 @@
       "recensioni": 97,
       "fonte": "Google Maps",
       "stato": "nessuno"
-    },
-    "la-lira-osteria-9649": {
-      "social": [],
-      "voto": 4.3,
-      "recensioni": 6,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
     }
   },
-  "crediti": 299
+  "crediti": 312
 }

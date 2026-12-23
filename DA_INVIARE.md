@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-23
+
+### Osteria del Donca (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/osteria-del-donca-ac1f/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Osteria%20del%20Donca%20Perugia
+- Su Google: 4,5 stelle, 579 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Osteria del Donca, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/osteria-del-donca-ac1f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### China's Bar (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/china-s-bar-6693/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=China%27s%20Bar%20Perugia
+- Su Google: 4 stelle, 161 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per China's Bar, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/china-s-bar-6693/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### La Lira Osteria (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-lira-osteria-9649/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20Lira%20Osteria%20Perugia
+- Su Google: 4,3 stelle, 6 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per La Lira Osteria, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-lira-osteria-9649/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Stellar Café: http://www.stellaperugia.it/
+- Bar Piscine: https://www.azzurrapiscine.it/aquapark-tavernelle/
+
 ## 2026-12-22
 
 ### Tabacchi Jazz rist. pizz. (pizzeria, messaggio B)
