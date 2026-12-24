@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-24
+
+### Bistrot Sfizi Coffee (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bistrot-sfizi-coffee-7aa7/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bistrot%20Sfizi%20Coffee%20Perugia
+- Su Google: 4,5 stelle, 335 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bistrot Sfizi Coffee, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bistrot-sfizi-coffee-7aa7/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Due+Due (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-due-due-f9e3/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Due%2BDue%20Perugia
+- Su Google: 4,2 stelle, 306 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,2 stelle su Google con 306 recensioni: complimenti! Ho notato che Bar Due+Due non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-due-due-f9e3/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar Tenda (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-tenda-6555/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Tenda%20Perugia
+- Su Google: 4,6 stelle, 83 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,6 stelle su Google con 83 recensioni: complimenti! Ho notato che Bar Tenda non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-tenda-6555/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Trilogy pub: http://www.trilogy.restaurant/
+
 ## 2026-12-23
 
 ### Osteria del Donca (ristorante, messaggio B)

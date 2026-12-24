@@ -612,6 +612,27 @@
       "nome": "La Lira Osteria",
       "data": "2026-12-23",
       "variante": "B"
+    },
+    "trilogy-pub-9e69": {
+      "nome": "Trilogy pub",
+      "data": "2026-12-24",
+      "esito": "ha_sito",
+      "sito": "http://www.trilogy.restaurant/"
+    },
+    "bistrot-sfizi-coffee-7aa7": {
+      "nome": "Bistrot Sfizi Coffee",
+      "data": "2026-12-24",
+      "variante": "B"
+    },
+    "bar-due-due-f9e3": {
+      "nome": "Bar Due+Due",
+      "data": "2026-12-24",
+      "variante": "A"
+    },
+    "bar-tenda-6555": {
+      "nome": "Bar Tenda",
+      "data": "2026-12-24",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -626,7 +647,16 @@
       "recensioni": 97,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "pizzeria-piscine-232f": {
+      "social": [
+        "https://www.facebook.com/ristlepiscine.psgiovanni/?locale=it_IT"
+      ],
+      "voto": null,
+      "recensioni": null,
+      "fonte": "ricerca Google",
+      "stato": "nessuno"
     }
   },
-  "crediti": 312
+  "crediti": 328
 }
