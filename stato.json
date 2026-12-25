@@ -633,6 +633,33 @@
       "nome": "Bar Tenda",
       "data": "2026-12-24",
       "variante": "A"
+    },
+    "osteria-del-bosco-cc57": {
+      "nome": "Osteria del Bosco",
+      "data": "2026-12-25",
+      "esito": "ha_sito",
+      "sito": "https://www.bosco131.it/"
+    },
+    "blue-bar-9d8b": {
+      "nome": "Blue Bar",
+      "data": "2026-12-25",
+      "esito": "ha_sito",
+      "sito": "https://blueside-design.com/pages/blueside-jazz-club-musica-arte-cultura-e-creativita-nel-cuore-di-perugia?srsltid=AY6E961QICiwWYmA_w8G1TE_G1qk092IE_FZQCjV8B1oBUxFcNRcgU4d"
+    },
+    "cral-pro-loco-colombella-c20c": {
+      "nome": "Cral Pro Loco Colombella",
+      "data": "2026-12-25",
+      "variante": "B"
+    },
+    "bar-centrale-2b50": {
+      "nome": "Bar Centrale",
+      "data": "2026-12-25",
+      "variante": "B"
+    },
+    "pizzeria-piscine-232f": {
+      "nome": "Pizzeria Piscine",
+      "data": "2026-12-25",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -647,16 +674,7 @@
       "recensioni": 97,
       "fonte": "Google Maps",
       "stato": "nessuno"
-    },
-    "pizzeria-piscine-232f": {
-      "social": [
-        "https://www.facebook.com/ristlepiscine.psgiovanni/?locale=it_IT"
-      ],
-      "voto": null,
-      "recensioni": null,
-      "fonte": "ricerca Google",
-      "stato": "nessuno"
     }
   },
-  "crediti": 328
+  "crediti": 341
 }

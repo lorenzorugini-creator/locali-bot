@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-25
+
+### Cral Pro Loco Colombella (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/cral-pro-loco-colombella-c20c/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Cral%20Pro%20Loco%20Colombella%20Perugia
+- Su Google: 4 stelle, 16 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Cral Pro Loco Colombella, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/cral-pro-loco-colombella-c20c/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Centrale (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-centrale-2b50/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Centrale%20Perugia
+- Su Google: 4,4 stelle, 11 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Centrale, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-centrale-2b50/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Pizzeria Piscine (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizzeria-piscine-232f/
+- Controllo sito: nessun sito trovato (fonte: ricerca Google). Verifica rapida: https://www.google.com/search?q=Pizzeria%20Piscine%20Perugia
+- Pagine social: https://www.facebook.com/ristlepiscine.psgiovanni/?locale=it_IT
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Pizzeria Piscine, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizzeria-piscine-232f/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Osteria del Bosco: https://www.bosco131.it/
+- Blue Bar: https://blueside-design.com/pages/blueside-jazz-club-musica-arte-cultura-e-creativita-nel-cuore-di-perugia?srsltid=AY6E961QICiwWYmA_w8G1TE_G1qk092IE_FZQCjV8B1oBUxFcNRcgU4d
+
 ## 2026-12-24
 
 ### Bistrot Sfizi Coffee (bar, messaggio B)
