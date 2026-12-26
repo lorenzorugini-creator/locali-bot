@@ -660,6 +660,21 @@
       "nome": "Pizzeria Piscine",
       "data": "2026-12-25",
       "variante": "B"
+    },
+    "citta-della-domenica-pizzeria-ristorante-ca4c": {
+      "nome": "Città della Domenica pizzeria ristorante",
+      "data": "2026-12-26",
+      "variante": "B"
+    },
+    "ecce-bombo-7090": {
+      "nome": "Ecce Bombo",
+      "data": "2026-12-26",
+      "variante": "A"
+    },
+    "bar-del-ciccio-e47d": {
+      "nome": "Bar del Ciccio",
+      "data": "2026-12-26",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -674,7 +689,21 @@
       "recensioni": 97,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "non-solo-moda-27eb": {
+      "social": [],
+      "voto": 4.8,
+      "recensioni": 22,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
+    },
+    "bar-firenze-2920": {
+      "social": [],
+      "voto": 4.4,
+      "recensioni": 69,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
     }
   },
-  "crediti": 341
+  "crediti": 356
 }

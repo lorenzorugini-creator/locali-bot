@@ -1,5 +1,60 @@
 # Messaggi da inviare
 
+## 2026-12-26
+
+### Città della Domenica pizzeria ristorante (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/citta-della-domenica-pizzeria-ristorante-ca4c/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Citt%C3%A0%20della%20Domenica%20pizzeria%20ristorante%20Perugia
+- Su Google: 3,9 stelle, 1000 recensioni
+- Pagine social: https://m.facebook.com/La-City-Citt%C3%A0-della-Domenica-399096243499082/?locale2=it_IT
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Città della Domenica pizzeria ristorante, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/citta-della-domenica-pizzeria-ristorante-ca4c/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Ecce Bombo (pub, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/ecce-bombo-7090/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Ecce%20Bombo%20Perugia
+- Su Google: 4,1 stelle, 459 recensioni
+- Pagine social: https://m.facebook.com/pages/category/Diner/Osteria-CicceBombo-1518862705077623/
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,1 stelle su Google con 459 recensioni: complimenti! Ho notato che Ecce Bombo non ha ancora un sito suo, dove mostrare menu, serate ed eventi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/ecce-bombo-7090/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar del Ciccio (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-del-ciccio-e47d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20del%20Ciccio%20Perugia
+- Su Google: 4,3 stelle, 234 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,3 stelle su Google con 234 recensioni: complimenti! Ho notato che Bar del Ciccio non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-del-ciccio-e47d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-12-25
 
 ### Cral Pro Loco Colombella (bar, messaggio B)
