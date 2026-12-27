@@ -675,6 +675,27 @@
       "nome": "Bar del Ciccio",
       "data": "2026-12-26",
       "variante": "A"
+    },
+    "el-cordobes-pizz-rist-5142": {
+      "nome": "El Cordobes pizz. rist.",
+      "data": "2026-12-27",
+      "esito": "ha_sito",
+      "sito": "http://www.cordobes.it/"
+    },
+    "bar-giusy-bff2": {
+      "nome": "Bar Giusy",
+      "data": "2026-12-27",
+      "variante": "A"
+    },
+    "enoteca-oberdan-perugia-c223": {
+      "nome": "Enoteca Oberdan Perugia",
+      "data": "2026-12-27",
+      "variante": "A"
+    },
+    "bar-firenze-2920": {
+      "nome": "Bar Firenze",
+      "data": "2026-12-27",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -696,14 +717,7 @@
       "recensioni": 22,
       "fonte": "Google Maps",
       "stato": "nessuno"
-    },
-    "bar-firenze-2920": {
-      "social": [],
-      "voto": 4.4,
-      "recensioni": 69,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
     }
   },
-  "crediti": 356
+  "crediti": 365
 }

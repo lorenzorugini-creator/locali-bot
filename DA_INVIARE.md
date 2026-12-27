@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-27
+
+### Bar Giusy (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-giusy-bff2/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Giusy%20Perugia
+- Su Google: 4,7 stelle, 269 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,7 stelle su Google con 269 recensioni: complimenti! Ho notato che Bar Giusy non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-giusy-bff2/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Enoteca Oberdan Perugia (pub, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/enoteca-oberdan-perugia-c223/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Enoteca%20Oberdan%20Perugia%20Perugia
+- Su Google: 4,8 stelle, 224 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,8 stelle su Google con 224 recensioni: complimenti! Ho notato che Enoteca Oberdan Perugia non ha ancora un sito suo, dove mostrare menu, serate ed eventi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/enoteca-oberdan-perugia-c223/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar Firenze (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-firenze-2920/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Firenze%20Perugia
+- Su Google: 4,4 stelle, 69 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Firenze, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-firenze-2920/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- El Cordobes pizz. rist.: http://www.cordobes.it/
+
 ## 2026-12-26
 
 ### Città della Domenica pizzeria ristorante (pizzeria, messaggio B)
