@@ -696,6 +696,27 @@
       "nome": "Bar Firenze",
       "data": "2026-12-27",
       "variante": "B"
+    },
+    "bar-giardino-4929": {
+      "nome": "Bar Giardino",
+      "data": "2026-12-28",
+      "esito": "ha_sito",
+      "sito": "http://www.ilgiardinoperugia.it/"
+    },
+    "pizz-rist-la-freccia-di-cupido-ded8": {
+      "nome": "pizz. rist. La Freccia di Cupido",
+      "data": "2026-12-28",
+      "variante": "B"
+    },
+    "la-leccornia-bar-gelateria-50e1": {
+      "nome": "La Leccornia Bar Gelateria",
+      "data": "2026-12-28",
+      "variante": "B"
+    },
+    "bar-mosa-e30a": {
+      "nome": "Bar Mosa'",
+      "data": "2026-12-28",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -719,5 +740,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 365
+  "crediti": 377
 }

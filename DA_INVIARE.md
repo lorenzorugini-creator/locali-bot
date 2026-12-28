@@ -1,5 +1,62 @@
 # Messaggi da inviare
 
+## 2026-12-28
+
+### pizz. rist. La Freccia di Cupido (pizzeria, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/pizz-rist-la-freccia-di-cupido-ded8/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=pizz.%20rist.%20La%20Freccia%20di%20Cupido%20Perugia
+- Su Google: 4,4 stelle, 366 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per pizz. rist. La Freccia di Cupido, con menu, orari e come ordinare:
+
+https://lorenzorugini-creator.github.io/locali-bot/pizz-rist-la-freccia-di-cupido-ded8/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### La Leccornia Bar Gelateria (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-leccornia-bar-gelateria-50e1/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20Leccornia%20Bar%20Gelateria%20Perugia
+- Su Google: 4,2 stelle, 192 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per La Leccornia Bar Gelateria, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-leccornia-bar-gelateria-50e1/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Bar Mosa' (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-mosa-e30a/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Mosa%27%20Perugia
+- Su Google: 4,3 stelle, 26 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Mosa', con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-mosa-e30a/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Bar Giardino: http://www.ilgiardinoperugia.it/
+
 ## 2026-12-27
 
 ### Bar Giusy (bar, messaggio A)
