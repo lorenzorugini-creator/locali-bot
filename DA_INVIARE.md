@@ -1,5 +1,58 @@
 # Messaggi da inviare
 
+## 2026-12-29
+
+### La Pannocchia piz. rist. (pizzeria, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/la-pannocchia-piz-rist-2ec5/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=La%20Pannocchia%20piz.%20rist.%20Perugia
+- Su Google: 4,3 stelle, 258 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,3 stelle su Google con 258 recensioni: complimenti! Ho notato che La Pannocchia piz. rist. non ha ancora un sito suo, dove mostrare menu, orari e come ordinare. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/la-pannocchia-piz-rist-2ec5/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Central Bar Borsalino (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/central-bar-borsalino-937d/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Central%20Bar%20Borsalino%20Perugia
+- Su Google: 4,5 stelle, 99 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,5 stelle su Google con 99 recensioni: complimenti! Ho notato che Central Bar Borsalino non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/central-bar-borsalino-937d/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Emanuele e Franco (parrucchiere, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/emanuele-e-franco-349c/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Emanuele%20e%20Franco%20Perugia
+- Su Google: 4,6 stelle, 27 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,6 stelle su Google con 27 recensioni: complimenti! Ho notato che Emanuele e Franco non ha ancora un sito suo, dove mostrare servizi, orari e prezzi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/emanuele-e-franco-349c/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
 ## 2026-12-28
 
 ### pizz. rist. La Freccia di Cupido (pizzeria, messaggio B)

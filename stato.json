@@ -717,6 +717,21 @@
       "nome": "Bar Mosa'",
       "data": "2026-12-28",
       "variante": "B"
+    },
+    "la-pannocchia-piz-rist-2ec5": {
+      "nome": "La Pannocchia piz. rist.",
+      "data": "2026-12-29",
+      "variante": "A"
+    },
+    "central-bar-borsalino-937d": {
+      "nome": "Central Bar Borsalino",
+      "data": "2026-12-29",
+      "variante": "A"
+    },
+    "emanuele-e-franco-349c": {
+      "nome": "Emanuele e Franco",
+      "data": "2026-12-29",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -738,7 +753,14 @@
       "recensioni": 22,
       "fonte": "Google Maps",
       "stato": "nessuno"
+    },
+    "circolo-endas-ad53": {
+      "social": [],
+      "voto": 4.7,
+      "recensioni": 3,
+      "fonte": "Google Maps",
+      "stato": "nessuno"
     }
   },
-  "crediti": 377
+  "crediti": 389
 }
