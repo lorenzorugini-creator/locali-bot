@@ -732,6 +732,27 @@
       "nome": "Emanuele e Franco",
       "data": "2026-12-29",
       "variante": "A"
+    },
+    "piadina-piu-e-pizza-zaza-1614": {
+      "nome": "Piadina Più e pizza Zaza'",
+      "data": "2026-12-30",
+      "esito": "ha_sito",
+      "sito": "http://www.piadinapiu.it/"
+    },
+    "bar-dello-sport-94b2": {
+      "nome": "Bar dello Sport",
+      "data": "2026-12-30",
+      "variante": "A"
+    },
+    "agriturismo-il-rosciolo-c9bb": {
+      "nome": "Agriturismo Il Rosciolò",
+      "data": "2026-12-30",
+      "variante": "A"
+    },
+    "non-solo-moda-27eb": {
+      "nome": "Non Solo Moda",
+      "data": "2026-12-30",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -747,13 +768,6 @@
       "fonte": "Google Maps",
       "stato": "nessuno"
     },
-    "non-solo-moda-27eb": {
-      "social": [],
-      "voto": 4.8,
-      "recensioni": 22,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    },
     "circolo-endas-ad53": {
       "social": [],
       "voto": 4.7,
@@ -762,5 +776,5 @@
       "stato": "nessuno"
     }
   },
-  "crediti": 389
+  "crediti": 398
 }
