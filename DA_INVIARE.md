@@ -1,5 +1,63 @@
 # Messaggi da inviare
 
+## 2026-12-31
+
+### Il golosone (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/il-golosone-a78b/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Il%20golosone%20Perugia
+- Su Google: 4,2 stelle, 92 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Il golosone, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/il-golosone-a78b/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Circolo Endas (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/circolo-endas-ad53/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Circolo%20Endas%20Perugia
+- Su Google: 4,7 stelle, 3 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho notato che Circolo Endas non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/circolo-endas-ad53/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Bar Fortuna (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/bar-fortuna-5879/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Bar%20Fortuna%20Perugia
+- Su Google: 3,8 stelle, 97 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Bar Fortuna, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/bar-fortuna-5879/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Pizza Zazà - Piadina: http://www.piadinapiu.it/
+- Immagine Uomo: https://immagineparrucchieri.wordpress.com/
+
 ## 2026-12-30
 
 ### Bar dello Sport (bar, messaggio A)

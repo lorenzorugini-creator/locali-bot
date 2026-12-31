@@ -753,6 +753,33 @@
       "nome": "Non Solo Moda",
       "data": "2026-12-30",
       "variante": "A"
+    },
+    "pizza-zaza-piadina-21fb": {
+      "nome": "Pizza Zazà - Piadina",
+      "data": "2026-12-31",
+      "esito": "ha_sito",
+      "sito": "http://www.piadinapiu.it/"
+    },
+    "immagine-uomo-16e6": {
+      "nome": "Immagine Uomo",
+      "data": "2026-12-31",
+      "esito": "ha_sito",
+      "sito": "https://immagineparrucchieri.wordpress.com/"
+    },
+    "il-golosone-a78b": {
+      "nome": "Il golosone",
+      "data": "2026-12-31",
+      "variante": "B"
+    },
+    "circolo-endas-ad53": {
+      "nome": "Circolo Endas",
+      "data": "2026-12-31",
+      "variante": "A"
+    },
+    "bar-fortuna-5879": {
+      "nome": "Bar Fortuna",
+      "data": "2026-12-31",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -761,20 +788,13 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {
-    "bar-fortuna-5879": {
+    "sporting-bar-9d97": {
       "social": [],
-      "voto": 3.8,
-      "recensioni": 97,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    },
-    "circolo-endas-ad53": {
-      "social": [],
-      "voto": 4.7,
-      "recensioni": 3,
+      "voto": 3.5,
+      "recensioni": 2,
       "fonte": "Google Maps",
       "stato": "nessuno"
     }
   },
-  "crediti": 398
+  "crediti": 410
 }
