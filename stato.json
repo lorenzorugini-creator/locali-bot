@@ -780,6 +780,40 @@
       "nome": "Bar Fortuna",
       "data": "2026-12-31",
       "variante": "B"
+    },
+    "ponte-0caa": {
+      "nome": "Ponte",
+      "data": "2027-01-01",
+      "esito": "ha_sito",
+      "sito": "https://pizzaponte-perugia.eatbu.com/?lang=it"
+    },
+    "self-service-cb7f": {
+      "nome": "Self-service",
+      "data": "2027-01-01",
+      "esito": "ha_sito",
+      "sito": "https://perugiamadonnalta.bloomest.it/"
+    },
+    "autogrill-2c7f": {
+      "nome": "Autogrill",
+      "data": "2027-01-01",
+      "esito": "ha_sito",
+      "sito": "https://www.autogrill.it/"
+    },
+    "sangallo-palace-f083": {
+      "nome": "Sangallo Palace",
+      "data": "2027-01-01",
+      "esito": "ha_sito",
+      "sito": "http://www.sangallo.it/"
+    },
+    "kinky-bar-1dce": {
+      "nome": "Kinky Bar",
+      "data": "2027-01-01",
+      "variante": "A"
+    },
+    "sporting-bar-9d97": {
+      "nome": "Sporting Bar",
+      "data": "2027-01-01",
+      "variante": "B"
     }
   },
   "saltati": [
@@ -787,14 +821,6 @@
     "notorious-pub",
     "effegi-acconciature-di-betti-e-bianconi"
   ],
-  "cache": {
-    "sporting-bar-9d97": {
-      "social": [],
-      "voto": 3.5,
-      "recensioni": 2,
-      "fonte": "Google Maps",
-      "stato": "nessuno"
-    }
-  },
-  "crediti": 410
+  "cache": {},
+  "crediti": 425
 }

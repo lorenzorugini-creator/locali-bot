@@ -1,5 +1,48 @@
 # Messaggi da inviare
 
+## 2027-01-01
+
+### Kinky Bar (bar, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/kinky-bar-1dce/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Kinky%20Bar%20Perugia
+- Su Google: 4,6 stelle, 87 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 4,6 stelle su Google con 87 recensioni: complimenti! Ho notato che Kinky Bar non ha ancora un sito suo, dove mostrare menu, orari e novità. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/kinky-bar-1dce/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Sporting Bar (bar, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/sporting-bar-9d97/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Sporting%20Bar%20Perugia
+- Su Google: 3,5 stelle, 2 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Sporting Bar, con menu, orari e novità:
+
+https://lorenzorugini-creator.github.io/locali-bot/sporting-bar-9d97/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Scartati perché hanno già un sito
+
+- Ponte: https://pizzaponte-perugia.eatbu.com/?lang=it
+- Self-service: https://perugiamadonnalta.bloomest.it/
+- Autogrill: https://www.autogrill.it/
+- Sangallo Palace: http://www.sangallo.it/
+
 ## 2026-12-31
 
 ### Il golosone (ristorante, messaggio B)
