@@ -814,6 +814,40 @@
       "nome": "Sporting Bar",
       "data": "2027-01-01",
       "variante": "B"
+    },
+    "relais-colle-del-sole-f1bb": {
+      "nome": "Relais Colle del Sole",
+      "data": "2027-01-02",
+      "esito": "ha_sito",
+      "sito": "http://www.riparelais.com/"
+    },
+    "autogrill-722f": {
+      "nome": "Autogrill",
+      "data": "2027-01-02",
+      "esito": "ha_sito",
+      "sito": "https://www.autogrill.it/"
+    },
+    "ristorante-il-postiglione-9e92": {
+      "nome": "Ristorante il Postiglione",
+      "data": "2027-01-02",
+      "esito": "ha_sito",
+      "sito": "http://www.locandadelpostiglione.com/"
+    },
+    "rock-n-roll-club-20c0": {
+      "nome": "Rock'N'Roll Club",
+      "data": "2027-01-02",
+      "esito": "ha_sito",
+      "sito": "http://www.urbanclub.it/"
+    },
+    "locanda-del-colle-c66a": {
+      "nome": "Locanda del Colle",
+      "data": "2027-01-02",
+      "variante": "B"
+    },
+    "remo-parrucchiere-per-signora-b1b9": {
+      "nome": "Remo parrucchiere per signora",
+      "data": "2027-01-02",
+      "variante": "A"
     }
   },
   "saltati": [
@@ -822,5 +856,5 @@
     "effegi-acconciature-di-betti-e-bianconi"
   ],
   "cache": {},
-  "crediti": 425
+  "crediti": 443
 }

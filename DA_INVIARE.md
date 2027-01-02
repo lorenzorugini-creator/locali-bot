@@ -1,5 +1,48 @@
 # Messaggi da inviare
 
+## 2027-01-02
+
+### Locanda del Colle (ristorante, messaggio B)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/locanda-del-colle-c66a/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Locanda%20del%20Colle%20Perugia
+- Su Google: 4,5 stelle, 362 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo, di Perugia. Ho preparato una bozza di sito gratuita per Locanda del Colle, con menu, orari e come prenotare:
+
+https://lorenzorugini-creator.github.io/locali-bot/locanda-del-colle-c66a/
+
+Dateci un'occhiata: se vi piace la completiamo con i vostri dati, altrimenti la cancello. Per non ricevere altri messaggi basta dirmelo. Grazie!
+```
+
+### Remo parrucchiere per signora (parrucchiere, messaggio A)
+
+- Telefono: non indicato
+- Anteprima: https://lorenzorugini-creator.github.io/locali-bot/remo-parrucchiere-per-signora-b1b9/
+- Controllo sito: nessun sito trovato (fonte: Google Maps). Verifica rapida: https://www.google.com/search?q=Remo%20parrucchiere%20per%20signora%20Perugia
+- Su Google: 5 stelle, 187 recensioni
+
+Messaggio da copiare:
+
+```text
+Buongiorno, sono Lorenzo e realizzo piccoli siti web per attività di Perugia. Ho visto che avete 5 stelle su Google con 187 recensioni: complimenti! Ho notato che Remo parrucchiere per signora non ha ancora un sito suo, dove mostrare servizi, orari e prezzi. Ho preparato per voi, gratis e senza impegno, una bozza:
+
+https://lorenzorugini-creator.github.io/locali-bot/remo-parrucchiere-per-signora-b1b9/
+
+È solo una proposta: se vi piace la completiamo con i vostri dati reali, se no nessun problema e la cancello. Se preferite non essere contattati, scrivetemelo e non vi disturberò più. Grazie e buona giornata!
+```
+
+### Scartati perché hanno già un sito
+
+- Relais Colle del Sole: http://www.riparelais.com/
+- Autogrill: https://www.autogrill.it/
+- Ristorante il Postiglione: http://www.locandadelpostiglione.com/
+- Rock'N'Roll Club: http://www.urbanclub.it/
+
 ## 2027-01-01
 
 ### Kinky Bar (bar, messaggio A)
